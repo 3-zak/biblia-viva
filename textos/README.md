@@ -1,0 +1,1 @@
+Arquivos dos textos bíblicos
