@@ -1,0 +1,18 @@
+{
+  "name": "Bíblia Viva",
+  "short_name": "Bíblia Viva",
+  "lang": "pt-BR",
+  "start_url": "../index.html",
+  "scope": "../",
+  "display": "standalone",
+  "background_color": "#f7f5ee",
+  "theme_color": "#173d32",
+  "icons": [
+    {
+      "src": "../imagem/logo.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
