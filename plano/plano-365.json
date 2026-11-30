@@ -1,0 +1,3881 @@
+{
+  "title": "Plano anual contínuo",
+  "description": "Leitura dos 66 livros em ordem ao longo de 365 dias.",
+  "days": [
+    {
+      "day": 1,
+      "readings": [
+        {
+          "book": "Gênesis",
+          "from": 1,
+          "to": 3
+        }
+      ]
+    },
+    {
+      "day": 2,
+      "readings": [
+        {
+          "book": "Gênesis",
+          "from": 4,
+          "to": 7
+        }
+      ]
+    },
+    {
+      "day": 3,
+      "readings": [
+        {
+          "book": "Gênesis",
+          "from": 8,
+          "to": 10
+        }
+      ]
+    },
+    {
+      "day": 4,
+      "readings": [
+        {
+          "book": "Gênesis",
+          "from": 11,
+          "to": 13
+        }
+      ]
+    },
+    {
+      "day": 5,
+      "readings": [
+        {
+          "book": "Gênesis",
+          "from": 14,
+          "to": 16
+        }
+      ]
+    },
+    {
+      "day": 6,
+      "readings": [
+        {
+          "book": "Gênesis",
+          "from": 17,
+          "to": 20
+        }
+      ]
+    },
+    {
+      "day": 7,
+      "readings": [
+        {
+          "book": "Gênesis",
+          "from": 21,
+          "to": 23
+        }
+      ]
+    },
+    {
+      "day": 8,
+      "readings": [
+        {
+          "book": "Gênesis",
+          "from": 24,
+          "to": 26
+        }
+      ]
+    },
+    {
+      "day": 9,
+      "readings": [
+        {
+          "book": "Gênesis",
+          "from": 27,
+          "to": 29
+        }
+      ]
+    },
+    {
+      "day": 10,
+      "readings": [
+        {
+          "book": "Gênesis",
+          "from": 30,
+          "to": 33
+        }
+      ]
+    },
+    {
+      "day": 11,
+      "readings": [
+        {
+          "book": "Gênesis",
+          "from": 34,
+          "to": 36
+        }
+      ]
+    },
+    {
+      "day": 12,
+      "readings": [
+        {
+          "book": "Gênesis",
+          "from": 37,
+          "to": 39
+        }
+      ]
+    },
+    {
+      "day": 13,
+      "readings": [
+        {
+          "book": "Gênesis",
+          "from": 40,
+          "to": 42
+        }
+      ]
+    },
+    {
+      "day": 14,
+      "readings": [
+        {
+          "book": "Gênesis",
+          "from": 43,
+          "to": 46
+        }
+      ]
+    },
+    {
+      "day": 15,
+      "readings": [
+        {
+          "book": "Gênesis",
+          "from": 47,
+          "to": 49
+        }
+      ]
+    },
+    {
+      "day": 16,
+      "readings": [
+        {
+          "book": "Gênesis",
+          "from": 50,
+          "to": 50
+        },
+        {
+          "book": "Êxodo",
+          "from": 1,
+          "to": 2
+        }
+      ]
+    },
+    {
+      "day": 17,
+      "readings": [
+        {
+          "book": "Êxodo",
+          "from": 3,
+          "to": 5
+        }
+      ]
+    },
+    {
+      "day": 18,
+      "readings": [
+        {
+          "book": "Êxodo",
+          "from": 6,
+          "to": 9
+        }
+      ]
+    },
+    {
+      "day": 19,
+      "readings": [
+        {
+          "book": "Êxodo",
+          "from": 10,
+          "to": 12
+        }
+      ]
+    },
+    {
+      "day": 20,
+      "readings": [
+        {
+          "book": "Êxodo",
+          "from": 13,
+          "to": 15
+        }
+      ]
+    },
+    {
+      "day": 21,
+      "readings": [
+        {
+          "book": "Êxodo",
+          "from": 16,
+          "to": 18
+        }
+      ]
+    },
+    {
+      "day": 22,
+      "readings": [
+        {
+          "book": "Êxodo",
+          "from": 19,
+          "to": 22
+        }
+      ]
+    },
+    {
+      "day": 23,
+      "readings": [
+        {
+          "book": "Êxodo",
+          "from": 23,
+          "to": 25
+        }
+      ]
+    },
+    {
+      "day": 24,
+      "readings": [
+        {
+          "book": "Êxodo",
+          "from": 26,
+          "to": 28
+        }
+      ]
+    },
+    {
+      "day": 25,
+      "readings": [
+        {
+          "book": "Êxodo",
+          "from": 29,
+          "to": 31
+        }
+      ]
+    },
+    {
+      "day": 26,
+      "readings": [
+        {
+          "book": "Êxodo",
+          "from": 32,
+          "to": 35
+        }
+      ]
+    },
+    {
+      "day": 27,
+      "readings": [
+        {
+          "book": "Êxodo",
+          "from": 36,
+          "to": 38
+        }
+      ]
+    },
+    {
+      "day": 28,
+      "readings": [
+        {
+          "book": "Êxodo",
+          "from": 39,
+          "to": 40
+        },
+        {
+          "book": "Levítico",
+          "from": 1,
+          "to": 1
+        }
+      ]
+    },
+    {
+      "day": 29,
+      "readings": [
+        {
+          "book": "Levítico",
+          "from": 2,
+          "to": 4
+        }
+      ]
+    },
+    {
+      "day": 30,
+      "readings": [
+        {
+          "book": "Levítico",
+          "from": 5,
+          "to": 8
+        }
+      ]
+    },
+    {
+      "day": 31,
+      "readings": [
+        {
+          "book": "Levítico",
+          "from": 9,
+          "to": 11
+        }
+      ]
+    },
+    {
+      "day": 32,
+      "readings": [
+        {
+          "book": "Levítico",
+          "from": 12,
+          "to": 14
+        }
+      ]
+    },
+    {
+      "day": 33,
+      "readings": [
+        {
+          "book": "Levítico",
+          "from": 15,
+          "to": 17
+        }
+      ]
+    },
+    {
+      "day": 34,
+      "readings": [
+        {
+          "book": "Levítico",
+          "from": 18,
+          "to": 21
+        }
+      ]
+    },
+    {
+      "day": 35,
+      "readings": [
+        {
+          "book": "Levítico",
+          "from": 22,
+          "to": 24
+        }
+      ]
+    },
+    {
+      "day": 36,
+      "readings": [
+        {
+          "book": "Levítico",
+          "from": 25,
+          "to": 27
+        }
+      ]
+    },
+    {
+      "day": 37,
+      "readings": [
+        {
+          "book": "Números",
+          "from": 1,
+          "to": 4
+        }
+      ]
+    },
+    {
+      "day": 38,
+      "readings": [
+        {
+          "book": "Números",
+          "from": 5,
+          "to": 7
+        }
+      ]
+    },
+    {
+      "day": 39,
+      "readings": [
+        {
+          "book": "Números",
+          "from": 8,
+          "to": 10
+        }
+      ]
+    },
+    {
+      "day": 40,
+      "readings": [
+        {
+          "book": "Números",
+          "from": 11,
+          "to": 13
+        }
+      ]
+    },
+    {
+      "day": 41,
+      "readings": [
+        {
+          "book": "Números",
+          "from": 14,
+          "to": 17
+        }
+      ]
+    },
+    {
+      "day": 42,
+      "readings": [
+        {
+          "book": "Números",
+          "from": 18,
+          "to": 20
+        }
+      ]
+    },
+    {
+      "day": 43,
+      "readings": [
+        {
+          "book": "Números",
+          "from": 21,
+          "to": 23
+        }
+      ]
+    },
+    {
+      "day": 44,
+      "readings": [
+        {
+          "book": "Números",
+          "from": 24,
+          "to": 26
+        }
+      ]
+    },
+    {
+      "day": 45,
+      "readings": [
+        {
+          "book": "Números",
+          "from": 27,
+          "to": 30
+        }
+      ]
+    },
+    {
+      "day": 46,
+      "readings": [
+        {
+          "book": "Números",
+          "from": 31,
+          "to": 33
+        }
+      ]
+    },
+    {
+      "day": 47,
+      "readings": [
+        {
+          "book": "Números",
+          "from": 34,
+          "to": 36
+        }
+      ]
+    },
+    {
+      "day": 48,
+      "readings": [
+        {
+          "book": "Deuteronômio",
+          "from": 1,
+          "to": 3
+        }
+      ]
+    },
+    {
+      "day": 49,
+      "readings": [
+        {
+          "book": "Deuteronômio",
+          "from": 4,
+          "to": 7
+        }
+      ]
+    },
+    {
+      "day": 50,
+      "readings": [
+        {
+          "book": "Deuteronômio",
+          "from": 8,
+          "to": 10
+        }
+      ]
+    },
+    {
+      "day": 51,
+      "readings": [
+        {
+          "book": "Deuteronômio",
+          "from": 11,
+          "to": 13
+        }
+      ]
+    },
+    {
+      "day": 52,
+      "readings": [
+        {
+          "book": "Deuteronômio",
+          "from": 14,
+          "to": 16
+        }
+      ]
+    },
+    {
+      "day": 53,
+      "readings": [
+        {
+          "book": "Deuteronômio",
+          "from": 17,
+          "to": 20
+        }
+      ]
+    },
+    {
+      "day": 54,
+      "readings": [
+        {
+          "book": "Deuteronômio",
+          "from": 21,
+          "to": 23
+        }
+      ]
+    },
+    {
+      "day": 55,
+      "readings": [
+        {
+          "book": "Deuteronômio",
+          "from": 24,
+          "to": 26
+        }
+      ]
+    },
+    {
+      "day": 56,
+      "readings": [
+        {
+          "book": "Deuteronômio",
+          "from": 27,
+          "to": 29
+        }
+      ]
+    },
+    {
+      "day": 57,
+      "readings": [
+        {
+          "book": "Deuteronômio",
+          "from": 30,
+          "to": 33
+        }
+      ]
+    },
+    {
+      "day": 58,
+      "readings": [
+        {
+          "book": "Deuteronômio",
+          "from": 34,
+          "to": 34
+        },
+        {
+          "book": "Josué",
+          "from": 1,
+          "to": 2
+        }
+      ]
+    },
+    {
+      "day": 59,
+      "readings": [
+        {
+          "book": "Josué",
+          "from": 3,
+          "to": 5
+        }
+      ]
+    },
+    {
+      "day": 60,
+      "readings": [
+        {
+          "book": "Josué",
+          "from": 6,
+          "to": 8
+        }
+      ]
+    },
+    {
+      "day": 61,
+      "readings": [
+        {
+          "book": "Josué",
+          "from": 9,
+          "to": 12
+        }
+      ]
+    },
+    {
+      "day": 62,
+      "readings": [
+        {
+          "book": "Josué",
+          "from": 13,
+          "to": 15
+        }
+      ]
+    },
+    {
+      "day": 63,
+      "readings": [
+        {
+          "book": "Josué",
+          "from": 16,
+          "to": 18
+        }
+      ]
+    },
+    {
+      "day": 64,
+      "readings": [
+        {
+          "book": "Josué",
+          "from": 19,
+          "to": 21
+        }
+      ]
+    },
+    {
+      "day": 65,
+      "readings": [
+        {
+          "book": "Josué",
+          "from": 22,
+          "to": 24
+        },
+        {
+          "book": "Juízes",
+          "from": 1,
+          "to": 1
+        }
+      ]
+    },
+    {
+      "day": 66,
+      "readings": [
+        {
+          "book": "Juízes",
+          "from": 2,
+          "to": 4
+        }
+      ]
+    },
+    {
+      "day": 67,
+      "readings": [
+        {
+          "book": "Juízes",
+          "from": 5,
+          "to": 7
+        }
+      ]
+    },
+    {
+      "day": 68,
+      "readings": [
+        {
+          "book": "Juízes",
+          "from": 8,
+          "to": 11
+        }
+      ]
+    },
+    {
+      "day": 69,
+      "readings": [
+        {
+          "book": "Juízes",
+          "from": 12,
+          "to": 14
+        }
+      ]
+    },
+    {
+      "day": 70,
+      "readings": [
+        {
+          "book": "Juízes",
+          "from": 15,
+          "to": 17
+        }
+      ]
+    },
+    {
+      "day": 71,
+      "readings": [
+        {
+          "book": "Juízes",
+          "from": 18,
+          "to": 20
+        }
+      ]
+    },
+    {
+      "day": 72,
+      "readings": [
+        {
+          "book": "Juízes",
+          "from": 21,
+          "to": 21
+        },
+        {
+          "book": "Rute",
+          "from": 1,
+          "to": 3
+        }
+      ]
+    },
+    {
+      "day": 73,
+      "readings": [
+        {
+          "book": "Rute",
+          "from": 4,
+          "to": 4
+        },
+        {
+          "book": "1 Samuel",
+          "from": 1,
+          "to": 2
+        }
+      ]
+    },
+    {
+      "day": 74,
+      "readings": [
+        {
+          "book": "1 Samuel",
+          "from": 3,
+          "to": 5
+        }
+      ]
+    },
+    {
+      "day": 75,
+      "readings": [
+        {
+          "book": "1 Samuel",
+          "from": 6,
+          "to": 8
+        }
+      ]
+    },
+    {
+      "day": 76,
+      "readings": [
+        {
+          "book": "1 Samuel",
+          "from": 9,
+          "to": 12
+        }
+      ]
+    },
+    {
+      "day": 77,
+      "readings": [
+        {
+          "book": "1 Samuel",
+          "from": 13,
+          "to": 15
+        }
+      ]
+    },
+    {
+      "day": 78,
+      "readings": [
+        {
+          "book": "1 Samuel",
+          "from": 16,
+          "to": 18
+        }
+      ]
+    },
+    {
+      "day": 79,
+      "readings": [
+        {
+          "book": "1 Samuel",
+          "from": 19,
+          "to": 21
+        }
+      ]
+    },
+    {
+      "day": 80,
+      "readings": [
+        {
+          "book": "1 Samuel",
+          "from": 22,
+          "to": 25
+        }
+      ]
+    },
+    {
+      "day": 81,
+      "readings": [
+        {
+          "book": "1 Samuel",
+          "from": 26,
+          "to": 28
+        }
+      ]
+    },
+    {
+      "day": 82,
+      "readings": [
+        {
+          "book": "1 Samuel",
+          "from": 29,
+          "to": 31
+        }
+      ]
+    },
+    {
+      "day": 83,
+      "readings": [
+        {
+          "book": "2 Samuel",
+          "from": 1,
+          "to": 3
+        }
+      ]
+    },
+    {
+      "day": 84,
+      "readings": [
+        {
+          "book": "2 Samuel",
+          "from": 4,
+          "to": 7
+        }
+      ]
+    },
+    {
+      "day": 85,
+      "readings": [
+        {
+          "book": "2 Samuel",
+          "from": 8,
+          "to": 10
+        }
+      ]
+    },
+    {
+      "day": 86,
+      "readings": [
+        {
+          "book": "2 Samuel",
+          "from": 11,
+          "to": 13
+        }
+      ]
+    },
+    {
+      "day": 87,
+      "readings": [
+        {
+          "book": "2 Samuel",
+          "from": 14,
+          "to": 16
+        }
+      ]
+    },
+    {
+      "day": 88,
+      "readings": [
+        {
+          "book": "2 Samuel",
+          "from": 17,
+          "to": 20
+        }
+      ]
+    },
+    {
+      "day": 89,
+      "readings": [
+        {
+          "book": "2 Samuel",
+          "from": 21,
+          "to": 23
+        }
+      ]
+    },
+    {
+      "day": 90,
+      "readings": [
+        {
+          "book": "2 Samuel",
+          "from": 24,
+          "to": 24
+        },
+        {
+          "book": "1 Reis",
+          "from": 1,
+          "to": 2
+        }
+      ]
+    },
+    {
+      "day": 91,
+      "readings": [
+        {
+          "book": "1 Reis",
+          "from": 3,
+          "to": 5
+        }
+      ]
+    },
+    {
+      "day": 92,
+      "readings": [
+        {
+          "book": "1 Reis",
+          "from": 6,
+          "to": 9
+        }
+      ]
+    },
+    {
+      "day": 93,
+      "readings": [
+        {
+          "book": "1 Reis",
+          "from": 10,
+          "to": 12
+        }
+      ]
+    },
+    {
+      "day": 94,
+      "readings": [
+        {
+          "book": "1 Reis",
+          "from": 13,
+          "to": 15
+        }
+      ]
+    },
+    {
+      "day": 95,
+      "readings": [
+        {
+          "book": "1 Reis",
+          "from": 16,
+          "to": 18
+        }
+      ]
+    },
+    {
+      "day": 96,
+      "readings": [
+        {
+          "book": "1 Reis",
+          "from": 19,
+          "to": 22
+        }
+      ]
+    },
+    {
+      "day": 97,
+      "readings": [
+        {
+          "book": "2 Reis",
+          "from": 1,
+          "to": 3
+        }
+      ]
+    },
+    {
+      "day": 98,
+      "readings": [
+        {
+          "book": "2 Reis",
+          "from": 4,
+          "to": 6
+        }
+      ]
+    },
+    {
+      "day": 99,
+      "readings": [
+        {
+          "book": "2 Reis",
+          "from": 7,
+          "to": 9
+        }
+      ]
+    },
+    {
+      "day": 100,
+      "readings": [
+        {
+          "book": "2 Reis",
+          "from": 10,
+          "to": 13
+        }
+      ]
+    },
+    {
+      "day": 101,
+      "readings": [
+        {
+          "book": "2 Reis",
+          "from": 14,
+          "to": 16
+        }
+      ]
+    },
+    {
+      "day": 102,
+      "readings": [
+        {
+          "book": "2 Reis",
+          "from": 17,
+          "to": 19
+        }
+      ]
+    },
+    {
+      "day": 103,
+      "readings": [
+        {
+          "book": "2 Reis",
+          "from": 20,
+          "to": 23
+        }
+      ]
+    },
+    {
+      "day": 104,
+      "readings": [
+        {
+          "book": "2 Reis",
+          "from": 24,
+          "to": 25
+        },
+        {
+          "book": "1 Crônicas",
+          "from": 1,
+          "to": 1
+        }
+      ]
+    },
+    {
+      "day": 105,
+      "readings": [
+        {
+          "book": "1 Crônicas",
+          "from": 2,
+          "to": 4
+        }
+      ]
+    },
+    {
+      "day": 106,
+      "readings": [
+        {
+          "book": "1 Crônicas",
+          "from": 5,
+          "to": 7
+        }
+      ]
+    },
+    {
+      "day": 107,
+      "readings": [
+        {
+          "book": "1 Crônicas",
+          "from": 8,
+          "to": 11
+        }
+      ]
+    },
+    {
+      "day": 108,
+      "readings": [
+        {
+          "book": "1 Crônicas",
+          "from": 12,
+          "to": 14
+        }
+      ]
+    },
+    {
+      "day": 109,
+      "readings": [
+        {
+          "book": "1 Crônicas",
+          "from": 15,
+          "to": 17
+        }
+      ]
+    },
+    {
+      "day": 110,
+      "readings": [
+        {
+          "book": "1 Crônicas",
+          "from": 18,
+          "to": 20
+        }
+      ]
+    },
+    {
+      "day": 111,
+      "readings": [
+        {
+          "book": "1 Crônicas",
+          "from": 21,
+          "to": 24
+        }
+      ]
+    },
+    {
+      "day": 112,
+      "readings": [
+        {
+          "book": "1 Crônicas",
+          "from": 25,
+          "to": 27
+        }
+      ]
+    },
+    {
+      "day": 113,
+      "readings": [
+        {
+          "book": "1 Crônicas",
+          "from": 28,
+          "to": 29
+        },
+        {
+          "book": "2 Crônicas",
+          "from": 1,
+          "to": 1
+        }
+      ]
+    },
+    {
+      "day": 114,
+      "readings": [
+        {
+          "book": "2 Crônicas",
+          "from": 2,
+          "to": 4
+        }
+      ]
+    },
+    {
+      "day": 115,
+      "readings": [
+        {
+          "book": "2 Crônicas",
+          "from": 5,
+          "to": 8
+        }
+      ]
+    },
+    {
+      "day": 116,
+      "readings": [
+        {
+          "book": "2 Crônicas",
+          "from": 9,
+          "to": 11
+        }
+      ]
+    },
+    {
+      "day": 117,
+      "readings": [
+        {
+          "book": "2 Crônicas",
+          "from": 12,
+          "to": 14
+        }
+      ]
+    },
+    {
+      "day": 118,
+      "readings": [
+        {
+          "book": "2 Crônicas",
+          "from": 15,
+          "to": 17
+        }
+      ]
+    },
+    {
+      "day": 119,
+      "readings": [
+        {
+          "book": "2 Crônicas",
+          "from": 18,
+          "to": 21
+        }
+      ]
+    },
+    {
+      "day": 120,
+      "readings": [
+        {
+          "book": "2 Crônicas",
+          "from": 22,
+          "to": 24
+        }
+      ]
+    },
+    {
+      "day": 121,
+      "readings": [
+        {
+          "book": "2 Crônicas",
+          "from": 25,
+          "to": 27
+        }
+      ]
+    },
+    {
+      "day": 122,
+      "readings": [
+        {
+          "book": "2 Crônicas",
+          "from": 28,
+          "to": 30
+        }
+      ]
+    },
+    {
+      "day": 123,
+      "readings": [
+        {
+          "book": "2 Crônicas",
+          "from": 31,
+          "to": 34
+        }
+      ]
+    },
+    {
+      "day": 124,
+      "readings": [
+        {
+          "book": "2 Crônicas",
+          "from": 35,
+          "to": 36
+        },
+        {
+          "book": "Esdras",
+          "from": 1,
+          "to": 1
+        }
+      ]
+    },
+    {
+      "day": 125,
+      "readings": [
+        {
+          "book": "Esdras",
+          "from": 2,
+          "to": 4
+        }
+      ]
+    },
+    {
+      "day": 126,
+      "readings": [
+        {
+          "book": "Esdras",
+          "from": 5,
+          "to": 7
+        }
+      ]
+    },
+    {
+      "day": 127,
+      "readings": [
+        {
+          "book": "Esdras",
+          "from": 8,
+          "to": 10
+        },
+        {
+          "book": "Neemias",
+          "from": 1,
+          "to": 1
+        }
+      ]
+    },
+    {
+      "day": 128,
+      "readings": [
+        {
+          "book": "Neemias",
+          "from": 2,
+          "to": 4
+        }
+      ]
+    },
+    {
+      "day": 129,
+      "readings": [
+        {
+          "book": "Neemias",
+          "from": 5,
+          "to": 7
+        }
+      ]
+    },
+    {
+      "day": 130,
+      "readings": [
+        {
+          "book": "Neemias",
+          "from": 8,
+          "to": 10
+        }
+      ]
+    },
+    {
+      "day": 131,
+      "readings": [
+        {
+          "book": "Neemias",
+          "from": 11,
+          "to": 13
+        },
+        {
+          "book": "Ester",
+          "from": 1,
+          "to": 1
+        }
+      ]
+    },
+    {
+      "day": 132,
+      "readings": [
+        {
+          "book": "Ester",
+          "from": 2,
+          "to": 4
+        }
+      ]
+    },
+    {
+      "day": 133,
+      "readings": [
+        {
+          "book": "Ester",
+          "from": 5,
+          "to": 7
+        }
+      ]
+    },
+    {
+      "day": 134,
+      "readings": [
+        {
+          "book": "Ester",
+          "from": 8,
+          "to": 10
+        },
+        {
+          "book": "Jó",
+          "from": 1,
+          "to": 1
+        }
+      ]
+    },
+    {
+      "day": 135,
+      "readings": [
+        {
+          "book": "Jó",
+          "from": 2,
+          "to": 4
+        }
+      ]
+    },
+    {
+      "day": 136,
+      "readings": [
+        {
+          "book": "Jó",
+          "from": 5,
+          "to": 7
+        }
+      ]
+    },
+    {
+      "day": 137,
+      "readings": [
+        {
+          "book": "Jó",
+          "from": 8,
+          "to": 10
+        }
+      ]
+    },
+    {
+      "day": 138,
+      "readings": [
+        {
+          "book": "Jó",
+          "from": 11,
+          "to": 14
+        }
+      ]
+    },
+    {
+      "day": 139,
+      "readings": [
+        {
+          "book": "Jó",
+          "from": 15,
+          "to": 17
+        }
+      ]
+    },
+    {
+      "day": 140,
+      "readings": [
+        {
+          "book": "Jó",
+          "from": 18,
+          "to": 20
+        }
+      ]
+    },
+    {
+      "day": 141,
+      "readings": [
+        {
+          "book": "Jó",
+          "from": 21,
+          "to": 23
+        }
+      ]
+    },
+    {
+      "day": 142,
+      "readings": [
+        {
+          "book": "Jó",
+          "from": 24,
+          "to": 27
+        }
+      ]
+    },
+    {
+      "day": 143,
+      "readings": [
+        {
+          "book": "Jó",
+          "from": 28,
+          "to": 30
+        }
+      ]
+    },
+    {
+      "day": 144,
+      "readings": [
+        {
+          "book": "Jó",
+          "from": 31,
+          "to": 33
+        }
+      ]
+    },
+    {
+      "day": 145,
+      "readings": [
+        {
+          "book": "Jó",
+          "from": 34,
+          "to": 36
+        }
+      ]
+    },
+    {
+      "day": 146,
+      "readings": [
+        {
+          "book": "Jó",
+          "from": 37,
+          "to": 40
+        }
+      ]
+    },
+    {
+      "day": 147,
+      "readings": [
+        {
+          "book": "Jó",
+          "from": 41,
+          "to": 42
+        },
+        {
+          "book": "Salmos",
+          "from": 1,
+          "to": 1
+        }
+      ]
+    },
+    {
+      "day": 148,
+      "readings": [
+        {
+          "book": "Salmos",
+          "from": 2,
+          "to": 4
+        }
+      ]
+    },
+    {
+      "day": 149,
+      "readings": [
+        {
+          "book": "Salmos",
+          "from": 5,
+          "to": 7
+        }
+      ]
+    },
+    {
+      "day": 150,
+      "readings": [
+        {
+          "book": "Salmos",
+          "from": 8,
+          "to": 11
+        }
+      ]
+    },
+    {
+      "day": 151,
+      "readings": [
+        {
+          "book": "Salmos",
+          "from": 12,
+          "to": 14
+        }
+      ]
+    },
+    {
+      "day": 152,
+      "readings": [
+        {
+          "book": "Salmos",
+          "from": 15,
+          "to": 17
+        }
+      ]
+    },
+    {
+      "day": 153,
+      "readings": [
+        {
+          "book": "Salmos",
+          "from": 18,
+          "to": 20
+        }
+      ]
+    },
+    {
+      "day": 154,
+      "readings": [
+        {
+          "book": "Salmos",
+          "from": 21,
+          "to": 24
+        }
+      ]
+    },
+    {
+      "day": 155,
+      "readings": [
+        {
+          "book": "Salmos",
+          "from": 25,
+          "to": 27
+        }
+      ]
+    },
+    {
+      "day": 156,
+      "readings": [
+        {
+          "book": "Salmos",
+          "from": 28,
+          "to": 30
+        }
+      ]
+    },
+    {
+      "day": 157,
+      "readings": [
+        {
+          "book": "Salmos",
+          "from": 31,
+          "to": 33
+        }
+      ]
+    },
+    {
+      "day": 158,
+      "readings": [
+        {
+          "book": "Salmos",
+          "from": 34,
+          "to": 37
+        }
+      ]
+    },
+    {
+      "day": 159,
+      "readings": [
+        {
+          "book": "Salmos",
+          "from": 38,
+          "to": 40
+        }
+      ]
+    },
+    {
+      "day": 160,
+      "readings": [
+        {
+          "book": "Salmos",
+          "from": 41,
+          "to": 43
+        }
+      ]
+    },
+    {
+      "day": 161,
+      "readings": [
+        {
+          "book": "Salmos",
+          "from": 44,
+          "to": 46
+        }
+      ]
+    },
+    {
+      "day": 162,
+      "readings": [
+        {
+          "book": "Salmos",
+          "from": 47,
+          "to": 50
+        }
+      ]
+    },
+    {
+      "day": 163,
+      "readings": [
+        {
+          "book": "Salmos",
+          "from": 51,
+          "to": 53
+        }
+      ]
+    },
+    {
+      "day": 164,
+      "readings": [
+        {
+          "book": "Salmos",
+          "from": 54,
+          "to": 56
+        }
+      ]
+    },
+    {
+      "day": 165,
+      "readings": [
+        {
+          "book": "Salmos",
+          "from": 57,
+          "to": 59
+        }
+      ]
+    },
+    {
+      "day": 166,
+      "readings": [
+        {
+          "book": "Salmos",
+          "from": 60,
+          "to": 63
+        }
+      ]
+    },
+    {
+      "day": 167,
+      "readings": [
+        {
+          "book": "Salmos",
+          "from": 64,
+          "to": 66
+        }
+      ]
+    },
+    {
+      "day": 168,
+      "readings": [
+        {
+          "book": "Salmos",
+          "from": 67,
+          "to": 69
+        }
+      ]
+    },
+    {
+      "day": 169,
+      "readings": [
+        {
+          "book": "Salmos",
+          "from": 70,
+          "to": 73
+        }
+      ]
+    },
+    {
+      "day": 170,
+      "readings": [
+        {
+          "book": "Salmos",
+          "from": 74,
+          "to": 76
+        }
+      ]
+    },
+    {
+      "day": 171,
+      "readings": [
+        {
+          "book": "Salmos",
+          "from": 77,
+          "to": 79
+        }
+      ]
+    },
+    {
+      "day": 172,
+      "readings": [
+        {
+          "book": "Salmos",
+          "from": 80,
+          "to": 82
+        }
+      ]
+    },
+    {
+      "day": 173,
+      "readings": [
+        {
+          "book": "Salmos",
+          "from": 83,
+          "to": 86
+        }
+      ]
+    },
+    {
+      "day": 174,
+      "readings": [
+        {
+          "book": "Salmos",
+          "from": 87,
+          "to": 89
+        }
+      ]
+    },
+    {
+      "day": 175,
+      "readings": [
+        {
+          "book": "Salmos",
+          "from": 90,
+          "to": 92
+        }
+      ]
+    },
+    {
+      "day": 176,
+      "readings": [
+        {
+          "book": "Salmos",
+          "from": 93,
+          "to": 95
+        }
+      ]
+    },
+    {
+      "day": 177,
+      "readings": [
+        {
+          "book": "Salmos",
+          "from": 96,
+          "to": 99
+        }
+      ]
+    },
+    {
+      "day": 178,
+      "readings": [
+        {
+          "book": "Salmos",
+          "from": 100,
+          "to": 102
+        }
+      ]
+    },
+    {
+      "day": 179,
+      "readings": [
+        {
+          "book": "Salmos",
+          "from": 103,
+          "to": 105
+        }
+      ]
+    },
+    {
+      "day": 180,
+      "readings": [
+        {
+          "book": "Salmos",
+          "from": 106,
+          "to": 108
+        }
+      ]
+    },
+    {
+      "day": 181,
+      "readings": [
+        {
+          "book": "Salmos",
+          "from": 109,
+          "to": 112
+        }
+      ]
+    },
+    {
+      "day": 182,
+      "readings": [
+        {
+          "book": "Salmos",
+          "from": 113,
+          "to": 115
+        }
+      ]
+    },
+    {
+      "day": 183,
+      "readings": [
+        {
+          "book": "Salmos",
+          "from": 116,
+          "to": 118
+        }
+      ]
+    },
+    {
+      "day": 184,
+      "readings": [
+        {
+          "book": "Salmos",
+          "from": 119,
+          "to": 121
+        }
+      ]
+    },
+    {
+      "day": 185,
+      "readings": [
+        {
+          "book": "Salmos",
+          "from": 122,
+          "to": 125
+        }
+      ]
+    },
+    {
+      "day": 186,
+      "readings": [
+        {
+          "book": "Salmos",
+          "from": 126,
+          "to": 128
+        }
+      ]
+    },
+    {
+      "day": 187,
+      "readings": [
+        {
+          "book": "Salmos",
+          "from": 129,
+          "to": 131
+        }
+      ]
+    },
+    {
+      "day": 188,
+      "readings": [
+        {
+          "book": "Salmos",
+          "from": 132,
+          "to": 134
+        }
+      ]
+    },
+    {
+      "day": 189,
+      "readings": [
+        {
+          "book": "Salmos",
+          "from": 135,
+          "to": 138
+        }
+      ]
+    },
+    {
+      "day": 190,
+      "readings": [
+        {
+          "book": "Salmos",
+          "from": 139,
+          "to": 141
+        }
+      ]
+    },
+    {
+      "day": 191,
+      "readings": [
+        {
+          "book": "Salmos",
+          "from": 142,
+          "to": 144
+        }
+      ]
+    },
+    {
+      "day": 192,
+      "readings": [
+        {
+          "book": "Salmos",
+          "from": 145,
+          "to": 147
+        }
+      ]
+    },
+    {
+      "day": 193,
+      "readings": [
+        {
+          "book": "Salmos",
+          "from": 148,
+          "to": 150
+        },
+        {
+          "book": "Provérbios",
+          "from": 1,
+          "to": 1
+        }
+      ]
+    },
+    {
+      "day": 194,
+      "readings": [
+        {
+          "book": "Provérbios",
+          "from": 2,
+          "to": 4
+        }
+      ]
+    },
+    {
+      "day": 195,
+      "readings": [
+        {
+          "book": "Provérbios",
+          "from": 5,
+          "to": 7
+        }
+      ]
+    },
+    {
+      "day": 196,
+      "readings": [
+        {
+          "book": "Provérbios",
+          "from": 8,
+          "to": 10
+        }
+      ]
+    },
+    {
+      "day": 197,
+      "readings": [
+        {
+          "book": "Provérbios",
+          "from": 11,
+          "to": 14
+        }
+      ]
+    },
+    {
+      "day": 198,
+      "readings": [
+        {
+          "book": "Provérbios",
+          "from": 15,
+          "to": 17
+        }
+      ]
+    },
+    {
+      "day": 199,
+      "readings": [
+        {
+          "book": "Provérbios",
+          "from": 18,
+          "to": 20
+        }
+      ]
+    },
+    {
+      "day": 200,
+      "readings": [
+        {
+          "book": "Provérbios",
+          "from": 21,
+          "to": 24
+        }
+      ]
+    },
+    {
+      "day": 201,
+      "readings": [
+        {
+          "book": "Provérbios",
+          "from": 25,
+          "to": 27
+        }
+      ]
+    },
+    {
+      "day": 202,
+      "readings": [
+        {
+          "book": "Provérbios",
+          "from": 28,
+          "to": 30
+        }
+      ]
+    },
+    {
+      "day": 203,
+      "readings": [
+        {
+          "book": "Provérbios",
+          "from": 31,
+          "to": 31
+        },
+        {
+          "book": "Eclesiastes",
+          "from": 1,
+          "to": 2
+        }
+      ]
+    },
+    {
+      "day": 204,
+      "readings": [
+        {
+          "book": "Eclesiastes",
+          "from": 3,
+          "to": 6
+        }
+      ]
+    },
+    {
+      "day": 205,
+      "readings": [
+        {
+          "book": "Eclesiastes",
+          "from": 7,
+          "to": 9
+        }
+      ]
+    },
+    {
+      "day": 206,
+      "readings": [
+        {
+          "book": "Eclesiastes",
+          "from": 10,
+          "to": 12
+        }
+      ]
+    },
+    {
+      "day": 207,
+      "readings": [
+        {
+          "book": "Cânticos",
+          "from": 1,
+          "to": 3
+        }
+      ]
+    },
+    {
+      "day": 208,
+      "readings": [
+        {
+          "book": "Cânticos",
+          "from": 4,
+          "to": 7
+        }
+      ]
+    },
+    {
+      "day": 209,
+      "readings": [
+        {
+          "book": "Cânticos",
+          "from": 8,
+          "to": 8
+        },
+        {
+          "book": "Isaías",
+          "from": 1,
+          "to": 2
+        }
+      ]
+    },
+    {
+      "day": 210,
+      "readings": [
+        {
+          "book": "Isaías",
+          "from": 3,
+          "to": 5
+        }
+      ]
+    },
+    {
+      "day": 211,
+      "readings": [
+        {
+          "book": "Isaías",
+          "from": 6,
+          "to": 8
+        }
+      ]
+    },
+    {
+      "day": 212,
+      "readings": [
+        {
+          "book": "Isaías",
+          "from": 9,
+          "to": 12
+        }
+      ]
+    },
+    {
+      "day": 213,
+      "readings": [
+        {
+          "book": "Isaías",
+          "from": 13,
+          "to": 15
+        }
+      ]
+    },
+    {
+      "day": 214,
+      "readings": [
+        {
+          "book": "Isaías",
+          "from": 16,
+          "to": 18
+        }
+      ]
+    },
+    {
+      "day": 215,
+      "readings": [
+        {
+          "book": "Isaías",
+          "from": 19,
+          "to": 21
+        }
+      ]
+    },
+    {
+      "day": 216,
+      "readings": [
+        {
+          "book": "Isaías",
+          "from": 22,
+          "to": 25
+        }
+      ]
+    },
+    {
+      "day": 217,
+      "readings": [
+        {
+          "book": "Isaías",
+          "from": 26,
+          "to": 28
+        }
+      ]
+    },
+    {
+      "day": 218,
+      "readings": [
+        {
+          "book": "Isaías",
+          "from": 29,
+          "to": 31
+        }
+      ]
+    },
+    {
+      "day": 219,
+      "readings": [
+        {
+          "book": "Isaías",
+          "from": 32,
+          "to": 34
+        }
+      ]
+    },
+    {
+      "day": 220,
+      "readings": [
+        {
+          "book": "Isaías",
+          "from": 35,
+          "to": 38
+        }
+      ]
+    },
+    {
+      "day": 221,
+      "readings": [
+        {
+          "book": "Isaías",
+          "from": 39,
+          "to": 41
+        }
+      ]
+    },
+    {
+      "day": 222,
+      "readings": [
+        {
+          "book": "Isaías",
+          "from": 42,
+          "to": 44
+        }
+      ]
+    },
+    {
+      "day": 223,
+      "readings": [
+        {
+          "book": "Isaías",
+          "from": 45,
+          "to": 47
+        }
+      ]
+    },
+    {
+      "day": 224,
+      "readings": [
+        {
+          "book": "Isaías",
+          "from": 48,
+          "to": 51
+        }
+      ]
+    },
+    {
+      "day": 225,
+      "readings": [
+        {
+          "book": "Isaías",
+          "from": 52,
+          "to": 54
+        }
+      ]
+    },
+    {
+      "day": 226,
+      "readings": [
+        {
+          "book": "Isaías",
+          "from": 55,
+          "to": 57
+        }
+      ]
+    },
+    {
+      "day": 227,
+      "readings": [
+        {
+          "book": "Isaías",
+          "from": 58,
+          "to": 60
+        }
+      ]
+    },
+    {
+      "day": 228,
+      "readings": [
+        {
+          "book": "Isaías",
+          "from": 61,
+          "to": 64
+        }
+      ]
+    },
+    {
+      "day": 229,
+      "readings": [
+        {
+          "book": "Isaías",
+          "from": 65,
+          "to": 66
+        },
+        {
+          "book": "Jeremias",
+          "from": 1,
+          "to": 1
+        }
+      ]
+    },
+    {
+      "day": 230,
+      "readings": [
+        {
+          "book": "Jeremias",
+          "from": 2,
+          "to": 4
+        }
+      ]
+    },
+    {
+      "day": 231,
+      "readings": [
+        {
+          "book": "Jeremias",
+          "from": 5,
+          "to": 7
+        }
+      ]
+    },
+    {
+      "day": 232,
+      "readings": [
+        {
+          "book": "Jeremias",
+          "from": 8,
+          "to": 11
+        }
+      ]
+    },
+    {
+      "day": 233,
+      "readings": [
+        {
+          "book": "Jeremias",
+          "from": 12,
+          "to": 14
+        }
+      ]
+    },
+    {
+      "day": 234,
+      "readings": [
+        {
+          "book": "Jeremias",
+          "from": 15,
+          "to": 17
+        }
+      ]
+    },
+    {
+      "day": 235,
+      "readings": [
+        {
+          "book": "Jeremias",
+          "from": 18,
+          "to": 21
+        }
+      ]
+    },
+    {
+      "day": 236,
+      "readings": [
+        {
+          "book": "Jeremias",
+          "from": 22,
+          "to": 24
+        }
+      ]
+    },
+    {
+      "day": 237,
+      "readings": [
+        {
+          "book": "Jeremias",
+          "from": 25,
+          "to": 27
+        }
+      ]
+    },
+    {
+      "day": 238,
+      "readings": [
+        {
+          "book": "Jeremias",
+          "from": 28,
+          "to": 30
+        }
+      ]
+    },
+    {
+      "day": 239,
+      "readings": [
+        {
+          "book": "Jeremias",
+          "from": 31,
+          "to": 34
+        }
+      ]
+    },
+    {
+      "day": 240,
+      "readings": [
+        {
+          "book": "Jeremias",
+          "from": 35,
+          "to": 37
+        }
+      ]
+    },
+    {
+      "day": 241,
+      "readings": [
+        {
+          "book": "Jeremias",
+          "from": 38,
+          "to": 40
+        }
+      ]
+    },
+    {
+      "day": 242,
+      "readings": [
+        {
+          "book": "Jeremias",
+          "from": 41,
+          "to": 43
+        }
+      ]
+    },
+    {
+      "day": 243,
+      "readings": [
+        {
+          "book": "Jeremias",
+          "from": 44,
+          "to": 47
+        }
+      ]
+    },
+    {
+      "day": 244,
+      "readings": [
+        {
+          "book": "Jeremias",
+          "from": 48,
+          "to": 50
+        }
+      ]
+    },
+    {
+      "day": 245,
+      "readings": [
+        {
+          "book": "Jeremias",
+          "from": 51,
+          "to": 52
+        },
+        {
+          "book": "Lamentações",
+          "from": 1,
+          "to": 1
+        }
+      ]
+    },
+    {
+      "day": 246,
+      "readings": [
+        {
+          "book": "Lamentações",
+          "from": 2,
+          "to": 4
+        }
+      ]
+    },
+    {
+      "day": 247,
+      "readings": [
+        {
+          "book": "Lamentações",
+          "from": 5,
+          "to": 5
+        },
+        {
+          "book": "Ezequiel",
+          "from": 1,
+          "to": 3
+        }
+      ]
+    },
+    {
+      "day": 248,
+      "readings": [
+        {
+          "book": "Ezequiel",
+          "from": 4,
+          "to": 6
+        }
+      ]
+    },
+    {
+      "day": 249,
+      "readings": [
+        {
+          "book": "Ezequiel",
+          "from": 7,
+          "to": 9
+        }
+      ]
+    },
+    {
+      "day": 250,
+      "readings": [
+        {
+          "book": "Ezequiel",
+          "from": 10,
+          "to": 12
+        }
+      ]
+    },
+    {
+      "day": 251,
+      "readings": [
+        {
+          "book": "Ezequiel",
+          "from": 13,
+          "to": 16
+        }
+      ]
+    },
+    {
+      "day": 252,
+      "readings": [
+        {
+          "book": "Ezequiel",
+          "from": 17,
+          "to": 19
+        }
+      ]
+    },
+    {
+      "day": 253,
+      "readings": [
+        {
+          "book": "Ezequiel",
+          "from": 20,
+          "to": 22
+        }
+      ]
+    },
+    {
+      "day": 254,
+      "readings": [
+        {
+          "book": "Ezequiel",
+          "from": 23,
+          "to": 25
+        }
+      ]
+    },
+    {
+      "day": 255,
+      "readings": [
+        {
+          "book": "Ezequiel",
+          "from": 26,
+          "to": 29
+        }
+      ]
+    },
+    {
+      "day": 256,
+      "readings": [
+        {
+          "book": "Ezequiel",
+          "from": 30,
+          "to": 32
+        }
+      ]
+    },
+    {
+      "day": 257,
+      "readings": [
+        {
+          "book": "Ezequiel",
+          "from": 33,
+          "to": 35
+        }
+      ]
+    },
+    {
+      "day": 258,
+      "readings": [
+        {
+          "book": "Ezequiel",
+          "from": 36,
+          "to": 38
+        }
+      ]
+    },
+    {
+      "day": 259,
+      "readings": [
+        {
+          "book": "Ezequiel",
+          "from": 39,
+          "to": 42
+        }
+      ]
+    },
+    {
+      "day": 260,
+      "readings": [
+        {
+          "book": "Ezequiel",
+          "from": 43,
+          "to": 45
+        }
+      ]
+    },
+    {
+      "day": 261,
+      "readings": [
+        {
+          "book": "Ezequiel",
+          "from": 46,
+          "to": 48
+        }
+      ]
+    },
+    {
+      "day": 262,
+      "readings": [
+        {
+          "book": "Daniel",
+          "from": 1,
+          "to": 3
+        }
+      ]
+    },
+    {
+      "day": 263,
+      "readings": [
+        {
+          "book": "Daniel",
+          "from": 4,
+          "to": 7
+        }
+      ]
+    },
+    {
+      "day": 264,
+      "readings": [
+        {
+          "book": "Daniel",
+          "from": 8,
+          "to": 10
+        }
+      ]
+    },
+    {
+      "day": 265,
+      "readings": [
+        {
+          "book": "Daniel",
+          "from": 11,
+          "to": 12
+        },
+        {
+          "book": "Oséias",
+          "from": 1,
+          "to": 1
+        }
+      ]
+    },
+    {
+      "day": 266,
+      "readings": [
+        {
+          "book": "Oséias",
+          "from": 2,
+          "to": 5
+        }
+      ]
+    },
+    {
+      "day": 267,
+      "readings": [
+        {
+          "book": "Oséias",
+          "from": 6,
+          "to": 8
+        }
+      ]
+    },
+    {
+      "day": 268,
+      "readings": [
+        {
+          "book": "Oséias",
+          "from": 9,
+          "to": 11
+        }
+      ]
+    },
+    {
+      "day": 269,
+      "readings": [
+        {
+          "book": "Oséias",
+          "from": 12,
+          "to": 14
+        }
+      ]
+    },
+    {
+      "day": 270,
+      "readings": [
+        {
+          "book": "Joel",
+          "from": 1,
+          "to": 3
+        },
+        {
+          "book": "Amós",
+          "from": 1,
+          "to": 1
+        }
+      ]
+    },
+    {
+      "day": 271,
+      "readings": [
+        {
+          "book": "Amós",
+          "from": 2,
+          "to": 4
+        }
+      ]
+    },
+    {
+      "day": 272,
+      "readings": [
+        {
+          "book": "Amós",
+          "from": 5,
+          "to": 7
+        }
+      ]
+    },
+    {
+      "day": 273,
+      "readings": [
+        {
+          "book": "Amós",
+          "from": 8,
+          "to": 9
+        },
+        {
+          "book": "Obadias",
+          "from": 1,
+          "to": 1
+        }
+      ]
+    },
+    {
+      "day": 274,
+      "readings": [
+        {
+          "book": "Jonas",
+          "from": 1,
+          "to": 4
+        }
+      ]
+    },
+    {
+      "day": 275,
+      "readings": [
+        {
+          "book": "Miquéias",
+          "from": 1,
+          "to": 3
+        }
+      ]
+    },
+    {
+      "day": 276,
+      "readings": [
+        {
+          "book": "Miquéias",
+          "from": 4,
+          "to": 6
+        }
+      ]
+    },
+    {
+      "day": 277,
+      "readings": [
+        {
+          "book": "Miquéias",
+          "from": 7,
+          "to": 7
+        },
+        {
+          "book": "Naum",
+          "from": 1,
+          "to": 2
+        }
+      ]
+    },
+    {
+      "day": 278,
+      "readings": [
+        {
+          "book": "Naum",
+          "from": 3,
+          "to": 3
+        },
+        {
+          "book": "Habacuque",
+          "from": 1,
+          "to": 3
+        }
+      ]
+    },
+    {
+      "day": 279,
+      "readings": [
+        {
+          "book": "Sofonias",
+          "from": 1,
+          "to": 3
+        }
+      ]
+    },
+    {
+      "day": 280,
+      "readings": [
+        {
+          "book": "Ageu",
+          "from": 1,
+          "to": 2
+        },
+        {
+          "book": "Zacarias",
+          "from": 1,
+          "to": 1
+        }
+      ]
+    },
+    {
+      "day": 281,
+      "readings": [
+        {
+          "book": "Zacarias",
+          "from": 2,
+          "to": 4
+        }
+      ]
+    },
+    {
+      "day": 282,
+      "readings": [
+        {
+          "book": "Zacarias",
+          "from": 5,
+          "to": 8
+        }
+      ]
+    },
+    {
+      "day": 283,
+      "readings": [
+        {
+          "book": "Zacarias",
+          "from": 9,
+          "to": 11
+        }
+      ]
+    },
+    {
+      "day": 284,
+      "readings": [
+        {
+          "book": "Zacarias",
+          "from": 12,
+          "to": 14
+        }
+      ]
+    },
+    {
+      "day": 285,
+      "readings": [
+        {
+          "book": "Malaquias",
+          "from": 1,
+          "to": 3
+        }
+      ]
+    },
+    {
+      "day": 286,
+      "readings": [
+        {
+          "book": "Malaquias",
+          "from": 4,
+          "to": 4
+        },
+        {
+          "book": "Mateus",
+          "from": 1,
+          "to": 3
+        }
+      ]
+    },
+    {
+      "day": 287,
+      "readings": [
+        {
+          "book": "Mateus",
+          "from": 4,
+          "to": 6
+        }
+      ]
+    },
+    {
+      "day": 288,
+      "readings": [
+        {
+          "book": "Mateus",
+          "from": 7,
+          "to": 9
+        }
+      ]
+    },
+    {
+      "day": 289,
+      "readings": [
+        {
+          "book": "Mateus",
+          "from": 10,
+          "to": 12
+        }
+      ]
+    },
+    {
+      "day": 290,
+      "readings": [
+        {
+          "book": "Mateus",
+          "from": 13,
+          "to": 16
+        }
+      ]
+    },
+    {
+      "day": 291,
+      "readings": [
+        {
+          "book": "Mateus",
+          "from": 17,
+          "to": 19
+        }
+      ]
+    },
+    {
+      "day": 292,
+      "readings": [
+        {
+          "book": "Mateus",
+          "from": 20,
+          "to": 22
+        }
+      ]
+    },
+    {
+      "day": 293,
+      "readings": [
+        {
+          "book": "Mateus",
+          "from": 23,
+          "to": 25
+        }
+      ]
+    },
+    {
+      "day": 294,
+      "readings": [
+        {
+          "book": "Mateus",
+          "from": 26,
+          "to": 28
+        },
+        {
+          "book": "Marcos",
+          "from": 1,
+          "to": 1
+        }
+      ]
+    },
+    {
+      "day": 295,
+      "readings": [
+        {
+          "book": "Marcos",
+          "from": 2,
+          "to": 4
+        }
+      ]
+    },
+    {
+      "day": 296,
+      "readings": [
+        {
+          "book": "Marcos",
+          "from": 5,
+          "to": 7
+        }
+      ]
+    },
+    {
+      "day": 297,
+      "readings": [
+        {
+          "book": "Marcos",
+          "from": 8,
+          "to": 10
+        }
+      ]
+    },
+    {
+      "day": 298,
+      "readings": [
+        {
+          "book": "Marcos",
+          "from": 11,
+          "to": 14
+        }
+      ]
+    },
+    {
+      "day": 299,
+      "readings": [
+        {
+          "book": "Marcos",
+          "from": 15,
+          "to": 16
+        },
+        {
+          "book": "Lucas",
+          "from": 1,
+          "to": 1
+        }
+      ]
+    },
+    {
+      "day": 300,
+      "readings": [
+        {
+          "book": "Lucas",
+          "from": 2,
+          "to": 4
+        }
+      ]
+    },
+    {
+      "day": 301,
+      "readings": [
+        {
+          "book": "Lucas",
+          "from": 5,
+          "to": 8
+        }
+      ]
+    },
+    {
+      "day": 302,
+      "readings": [
+        {
+          "book": "Lucas",
+          "from": 9,
+          "to": 11
+        }
+      ]
+    },
+    {
+      "day": 303,
+      "readings": [
+        {
+          "book": "Lucas",
+          "from": 12,
+          "to": 14
+        }
+      ]
+    },
+    {
+      "day": 304,
+      "readings": [
+        {
+          "book": "Lucas",
+          "from": 15,
+          "to": 17
+        }
+      ]
+    },
+    {
+      "day": 305,
+      "readings": [
+        {
+          "book": "Lucas",
+          "from": 18,
+          "to": 21
+        }
+      ]
+    },
+    {
+      "day": 306,
+      "readings": [
+        {
+          "book": "Lucas",
+          "from": 22,
+          "to": 24
+        }
+      ]
+    },
+    {
+      "day": 307,
+      "readings": [
+        {
+          "book": "João",
+          "from": 1,
+          "to": 3
+        }
+      ]
+    },
+    {
+      "day": 308,
+      "readings": [
+        {
+          "book": "João",
+          "from": 4,
+          "to": 6
+        }
+      ]
+    },
+    {
+      "day": 309,
+      "readings": [
+        {
+          "book": "João",
+          "from": 7,
+          "to": 10
+        }
+      ]
+    },
+    {
+      "day": 310,
+      "readings": [
+        {
+          "book": "João",
+          "from": 11,
+          "to": 13
+        }
+      ]
+    },
+    {
+      "day": 311,
+      "readings": [
+        {
+          "book": "João",
+          "from": 14,
+          "to": 16
+        }
+      ]
+    },
+    {
+      "day": 312,
+      "readings": [
+        {
+          "book": "João",
+          "from": 17,
+          "to": 19
+        }
+      ]
+    },
+    {
+      "day": 313,
+      "readings": [
+        {
+          "book": "João",
+          "from": 20,
+          "to": 21
+        },
+        {
+          "book": "Atos",
+          "from": 1,
+          "to": 2
+        }
+      ]
+    },
+    {
+      "day": 314,
+      "readings": [
+        {
+          "book": "Atos",
+          "from": 3,
+          "to": 5
+        }
+      ]
+    },
+    {
+      "day": 315,
+      "readings": [
+        {
+          "book": "Atos",
+          "from": 6,
+          "to": 8
+        }
+      ]
+    },
+    {
+      "day": 316,
+      "readings": [
+        {
+          "book": "Atos",
+          "from": 9,
+          "to": 11
+        }
+      ]
+    },
+    {
+      "day": 317,
+      "readings": [
+        {
+          "book": "Atos",
+          "from": 12,
+          "to": 15
+        }
+      ]
+    },
+    {
+      "day": 318,
+      "readings": [
+        {
+          "book": "Atos",
+          "from": 16,
+          "to": 18
+        }
+      ]
+    },
+    {
+      "day": 319,
+      "readings": [
+        {
+          "book": "Atos",
+          "from": 19,
+          "to": 21
+        }
+      ]
+    },
+    {
+      "day": 320,
+      "readings": [
+        {
+          "book": "Atos",
+          "from": 22,
+          "to": 24
+        }
+      ]
+    },
+    {
+      "day": 321,
+      "readings": [
+        {
+          "book": "Atos",
+          "from": 25,
+          "to": 28
+        }
+      ]
+    },
+    {
+      "day": 322,
+      "readings": [
+        {
+          "book": "Romanos",
+          "from": 1,
+          "to": 3
+        }
+      ]
+    },
+    {
+      "day": 323,
+      "readings": [
+        {
+          "book": "Romanos",
+          "from": 4,
+          "to": 6
+        }
+      ]
+    },
+    {
+      "day": 324,
+      "readings": [
+        {
+          "book": "Romanos",
+          "from": 7,
+          "to": 9
+        }
+      ]
+    },
+    {
+      "day": 325,
+      "readings": [
+        {
+          "book": "Romanos",
+          "from": 10,
+          "to": 13
+        }
+      ]
+    },
+    {
+      "day": 326,
+      "readings": [
+        {
+          "book": "Romanos",
+          "from": 14,
+          "to": 16
+        }
+      ]
+    },
+    {
+      "day": 327,
+      "readings": [
+        {
+          "book": "1 Coríntios",
+          "from": 1,
+          "to": 3
+        }
+      ]
+    },
+    {
+      "day": 328,
+      "readings": [
+        {
+          "book": "1 Coríntios",
+          "from": 4,
+          "to": 6
+        }
+      ]
+    },
+    {
+      "day": 329,
+      "readings": [
+        {
+          "book": "1 Coríntios",
+          "from": 7,
+          "to": 10
+        }
+      ]
+    },
+    {
+      "day": 330,
+      "readings": [
+        {
+          "book": "1 Coríntios",
+          "from": 11,
+          "to": 13
+        }
+      ]
+    },
+    {
+      "day": 331,
+      "readings": [
+        {
+          "book": "1 Coríntios",
+          "from": 14,
+          "to": 16
+        }
+      ]
+    },
+    {
+      "day": 332,
+      "readings": [
+        {
+          "book": "2 Coríntios",
+          "from": 1,
+          "to": 4
+        }
+      ]
+    },
+    {
+      "day": 333,
+      "readings": [
+        {
+          "book": "2 Coríntios",
+          "from": 5,
+          "to": 7
+        }
+      ]
+    },
+    {
+      "day": 334,
+      "readings": [
+        {
+          "book": "2 Coríntios",
+          "from": 8,
+          "to": 10
+        }
+      ]
+    },
+    {
+      "day": 335,
+      "readings": [
+        {
+          "book": "2 Coríntios",
+          "from": 11,
+          "to": 13
+        }
+      ]
+    },
+    {
+      "day": 336,
+      "readings": [
+        {
+          "book": "Gálatas",
+          "from": 1,
+          "to": 4
+        }
+      ]
+    },
+    {
+      "day": 337,
+      "readings": [
+        {
+          "book": "Gálatas",
+          "from": 5,
+          "to": 6
+        },
+        {
+          "book": "Efésios",
+          "from": 1,
+          "to": 1
+        }
+      ]
+    },
+    {
+      "day": 338,
+      "readings": [
+        {
+          "book": "Efésios",
+          "from": 2,
+          "to": 4
+        }
+      ]
+    },
+    {
+      "day": 339,
+      "readings": [
+        {
+          "book": "Efésios",
+          "from": 5,
+          "to": 6
+        },
+        {
+          "book": "Filipenses",
+          "from": 1,
+          "to": 1
+        }
+      ]
+    },
+    {
+      "day": 340,
+      "readings": [
+        {
+          "book": "Filipenses",
+          "from": 2,
+          "to": 4
+        },
+        {
+          "book": "Colossenses",
+          "from": 1,
+          "to": 1
+        }
+      ]
+    },
+    {
+      "day": 341,
+      "readings": [
+        {
+          "book": "Colossenses",
+          "from": 2,
+          "to": 4
+        }
+      ]
+    },
+    {
+      "day": 342,
+      "readings": [
+        {
+          "book": "1 Tessalonicenses",
+          "from": 1,
+          "to": 3
+        }
+      ]
+    },
+    {
+      "day": 343,
+      "readings": [
+        {
+          "book": "1 Tessalonicenses",
+          "from": 4,
+          "to": 5
+        },
+        {
+          "book": "2 Tessalonicenses",
+          "from": 1,
+          "to": 1
+        }
+      ]
+    },
+    {
+      "day": 344,
+      "readings": [
+        {
+          "book": "2 Tessalonicenses",
+          "from": 2,
+          "to": 3
+        },
+        {
+          "book": "1 Timóteo",
+          "from": 1,
+          "to": 2
+        }
+      ]
+    },
+    {
+      "day": 345,
+      "readings": [
+        {
+          "book": "1 Timóteo",
+          "from": 3,
+          "to": 5
+        }
+      ]
+    },
+    {
+      "day": 346,
+      "readings": [
+        {
+          "book": "1 Timóteo",
+          "from": 6,
+          "to": 6
+        },
+        {
+          "book": "2 Timóteo",
+          "from": 1,
+          "to": 2
+        }
+      ]
+    },
+    {
+      "day": 347,
+      "readings": [
+        {
+          "book": "2 Timóteo",
+          "from": 3,
+          "to": 4
+        },
+        {
+          "book": "Tito",
+          "from": 1,
+          "to": 1
+        }
+      ]
+    },
+    {
+      "day": 348,
+      "readings": [
+        {
+          "book": "Tito",
+          "from": 2,
+          "to": 3
+        },
+        {
+          "book": "Filemom",
+          "from": 1,
+          "to": 1
+        },
+        {
+          "book": "Hebreus",
+          "from": 1,
+          "to": 1
+        }
+      ]
+    },
+    {
+      "day": 349,
+      "readings": [
+        {
+          "book": "Hebreus",
+          "from": 2,
+          "to": 4
+        }
+      ]
+    },
+    {
+      "day": 350,
+      "readings": [
+        {
+          "book": "Hebreus",
+          "from": 5,
+          "to": 7
+        }
+      ]
+    },
+    {
+      "day": 351,
+      "readings": [
+        {
+          "book": "Hebreus",
+          "from": 8,
+          "to": 10
+        }
+      ]
+    },
+    {
+      "day": 352,
+      "readings": [
+        {
+          "book": "Hebreus",
+          "from": 11,
+          "to": 13
+        },
+        {
+          "book": "Tiago",
+          "from": 1,
+          "to": 1
+        }
+      ]
+    },
+    {
+      "day": 353,
+      "readings": [
+        {
+          "book": "Tiago",
+          "from": 2,
+          "to": 4
+        }
+      ]
+    },
+    {
+      "day": 354,
+      "readings": [
+        {
+          "book": "Tiago",
+          "from": 5,
+          "to": 5
+        },
+        {
+          "book": "1 Pedro",
+          "from": 1,
+          "to": 2
+        }
+      ]
+    },
+    {
+      "day": 355,
+      "readings": [
+        {
+          "book": "1 Pedro",
+          "from": 3,
+          "to": 5
+        }
+      ]
+    },
+    {
+      "day": 356,
+      "readings": [
+        {
+          "book": "2 Pedro",
+          "from": 1,
+          "to": 3
+        },
+        {
+          "book": "1 João",
+          "from": 1,
+          "to": 1
+        }
+      ]
+    },
+    {
+      "day": 357,
+      "readings": [
+        {
+          "book": "1 João",
+          "from": 2,
+          "to": 4
+        }
+      ]
+    },
+    {
+      "day": 358,
+      "readings": [
+        {
+          "book": "1 João",
+          "from": 5,
+          "to": 5
+        },
+        {
+          "book": "2 João",
+          "from": 1,
+          "to": 1
+        },
+        {
+          "book": "3 João",
+          "from": 1,
+          "to": 1
+        }
+      ]
+    },
+    {
+      "day": 359,
+      "readings": [
+        {
+          "book": "Judas",
+          "from": 1,
+          "to": 1
+        },
+        {
+          "book": "Apocalipse",
+          "from": 1,
+          "to": 2
+        }
+      ]
+    },
+    {
+      "day": 360,
+      "readings": [
+        {
+          "book": "Apocalipse",
+          "from": 3,
+          "to": 6
+        }
+      ]
+    },
+    {
+      "day": 361,
+      "readings": [
+        {
+          "book": "Apocalipse",
+          "from": 7,
+          "to": 9
+        }
+      ]
+    },
+    {
+      "day": 362,
+      "readings": [
+        {
+          "book": "Apocalipse",
+          "from": 10,
+          "to": 12
+        }
+      ]
+    },
+    {
+      "day": 363,
+      "readings": [
+        {
+          "book": "Apocalipse",
+          "from": 13,
+          "to": 15
+        }
+      ]
+    },
+    {
+      "day": 364,
+      "readings": [
+        {
+          "book": "Apocalipse",
+          "from": 16,
+          "to": 19
+        }
+      ]
+    },
+    {
+      "day": 365,
+      "readings": [
+        {
+          "book": "Apocalipse",
+          "from": 20,
+          "to": 22
+        }
+      ]
+    }
+  ]
+}
