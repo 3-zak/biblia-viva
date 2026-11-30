@@ -1,0 +1,18 @@
+{
+  "version": "Minha tradução",
+  "books": [
+    {
+      "name": "Gênesis",
+      "chapters": [
+        {
+          "verses": [
+            {
+              "verse": 1,
+              "text": "Texto de exemplo inserido por você"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
