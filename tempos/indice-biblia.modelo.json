@@ -1,0 +1,16 @@
+{
+  "books": {
+    "Gênesis": {
+      "chapters": [
+        {
+          "chapter": 1,
+          "startMs": 0
+        },
+        {
+          "chapter": 2,
+          "startMs": 189000
+        }
+      ]
+    }
+  }
+}

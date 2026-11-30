@@ -1,0 +1,5025 @@
+{
+  "sourceFile": "tempos.txt",
+  "books": {
+    "Gênesis": {
+      "chapters": [
+        {
+          "chapter": 1,
+          "startMs": 8000
+        },
+        {
+          "chapter": 2,
+          "startMs": 356000
+        },
+        {
+          "chapter": 3,
+          "startMs": 621000
+        },
+        {
+          "chapter": 4,
+          "startMs": 927000
+        },
+        {
+          "chapter": 5,
+          "startMs": 1204000
+        },
+        {
+          "chapter": 6,
+          "startMs": 1432000
+        },
+        {
+          "chapter": 7,
+          "startMs": 1658000
+        },
+        {
+          "chapter": 8,
+          "startMs": 1880000
+        },
+        {
+          "chapter": 9,
+          "startMs": 2095000
+        },
+        {
+          "chapter": 10,
+          "startMs": 2361000
+        },
+        {
+          "chapter": 11,
+          "startMs": 2620000
+        },
+        {
+          "chapter": 12,
+          "startMs": 2874000
+        },
+        {
+          "chapter": 13,
+          "startMs": 3099000
+        },
+        {
+          "chapter": 14,
+          "startMs": 3277000
+        },
+        {
+          "chapter": 15,
+          "startMs": 3559000
+        },
+        {
+          "chapter": 16,
+          "startMs": 3785000
+        },
+        {
+          "chapter": 17,
+          "startMs": 3964000
+        },
+        {
+          "chapter": 18,
+          "startMs": 4306000
+        },
+        {
+          "chapter": 19,
+          "startMs": 4669000
+        },
+        {
+          "chapter": 20,
+          "startMs": 5104000
+        },
+        {
+          "chapter": 21,
+          "startMs": 5305000
+        },
+        {
+          "chapter": 22,
+          "startMs": 5613000
+        },
+        {
+          "chapter": 23,
+          "startMs": 5889000
+        },
+        {
+          "chapter": 24,
+          "startMs": 6080000
+        },
+        {
+          "chapter": 25,
+          "startMs": 6786000
+        },
+        {
+          "chapter": 26,
+          "startMs": 7117000
+        },
+        {
+          "chapter": 27,
+          "startMs": 7498000
+        },
+        {
+          "chapter": 28,
+          "startMs": 8021000
+        },
+        {
+          "chapter": 29,
+          "startMs": 8254000
+        },
+        {
+          "chapter": 30,
+          "startMs": 8626000
+        },
+        {
+          "chapter": 31,
+          "startMs": 9053000
+        },
+        {
+          "chapter": 32,
+          "startMs": 9616000
+        },
+        {
+          "chapter": 33,
+          "startMs": 9923000
+        },
+        {
+          "chapter": 34,
+          "startMs": 10138000
+        },
+        {
+          "chapter": 35,
+          "startMs": 10454000
+        },
+        {
+          "chapter": 36,
+          "startMs": 10757000
+        },
+        {
+          "chapter": 37,
+          "startMs": 11116000
+        },
+        {
+          "chapter": 38,
+          "startMs": 11482000
+        },
+        {
+          "chapter": 39,
+          "startMs": 11801000
+        },
+        {
+          "chapter": 40,
+          "startMs": 12023000
+        },
+        {
+          "chapter": 41,
+          "startMs": 12238000
+        },
+        {
+          "chapter": 42,
+          "startMs": 12759000
+        },
+        {
+          "chapter": 43,
+          "startMs": 13153000
+        },
+        {
+          "chapter": 44,
+          "startMs": 13548000
+        },
+        {
+          "chapter": 45,
+          "startMs": 13866000
+        },
+        {
+          "chapter": 46,
+          "startMs": 14203000
+        },
+        {
+          "chapter": 47,
+          "startMs": 14530000
+        },
+        {
+          "chapter": 48,
+          "startMs": 14924000
+        },
+        {
+          "chapter": 49,
+          "startMs": 15209000
+        },
+        {
+          "chapter": 50,
+          "startMs": 15573000
+        }
+      ]
+    },
+    "Êxodo": {
+      "chapters": [
+        {
+          "chapter": 1,
+          "startMs": 8000
+        },
+        {
+          "chapter": 2,
+          "startMs": 213000
+        },
+        {
+          "chapter": 3,
+          "startMs": 499000
+        },
+        {
+          "chapter": 4,
+          "startMs": 822000
+        },
+        {
+          "chapter": 5,
+          "startMs": 1204000
+        },
+        {
+          "chapter": 6,
+          "startMs": 1447000
+        },
+        {
+          "chapter": 7,
+          "startMs": 1776000
+        },
+        {
+          "chapter": 8,
+          "startMs": 2071000
+        },
+        {
+          "chapter": 9,
+          "startMs": 2469000
+        },
+        {
+          "chapter": 10,
+          "startMs": 2863000
+        },
+        {
+          "chapter": 11,
+          "startMs": 3243000
+        },
+        {
+          "chapter": 12,
+          "startMs": 3394000
+        },
+        {
+          "chapter": 13,
+          "startMs": 3989000
+        },
+        {
+          "chapter": 14,
+          "startMs": 4263000
+        },
+        {
+          "chapter": 15,
+          "startMs": 4651000
+        },
+        {
+          "chapter": 16,
+          "startMs": 4978000
+        },
+        {
+          "chapter": 17,
+          "startMs": 5406000
+        },
+        {
+          "chapter": 18,
+          "startMs": 5599000
+        },
+        {
+          "chapter": 19,
+          "startMs": 5911000
+        },
+        {
+          "chapter": 20,
+          "startMs": 6199000
+        },
+        {
+          "chapter": 21,
+          "startMs": 6453000
+        },
+        {
+          "chapter": 22,
+          "startMs": 6821000
+        },
+        {
+          "chapter": 23,
+          "startMs": 7178000
+        },
+        {
+          "chapter": 24,
+          "startMs": 7580000
+        },
+        {
+          "chapter": 25,
+          "startMs": 7806000
+        },
+        {
+          "chapter": 26,
+          "startMs": 8138000
+        },
+        {
+          "chapter": 27,
+          "startMs": 8470000
+        },
+        {
+          "chapter": 28,
+          "startMs": 8681000
+        },
+        {
+          "chapter": 29,
+          "startMs": 9130000
+        },
+        {
+          "chapter": 30,
+          "startMs": 9614000
+        },
+        {
+          "chapter": 31,
+          "startMs": 10002000
+        },
+        {
+          "chapter": 32,
+          "startMs": 10186000
+        },
+        {
+          "chapter": 33,
+          "startMs": 10607000
+        },
+        {
+          "chapter": 34,
+          "startMs": 10913000
+        },
+        {
+          "chapter": 35,
+          "startMs": 11342000
+        },
+        {
+          "chapter": 36,
+          "startMs": 11652000
+        },
+        {
+          "chapter": 37,
+          "startMs": 11974000
+        },
+        {
+          "chapter": 38,
+          "startMs": 12202000
+        },
+        {
+          "chapter": 39,
+          "startMs": 12490000
+        },
+        {
+          "chapter": 40,
+          "startMs": 12876000
+        }
+      ]
+    },
+    "Levítico": {
+      "chapters": [
+        {
+          "chapter": 1,
+          "startMs": 8000
+        },
+        {
+          "chapter": 2,
+          "startMs": 205000
+        },
+        {
+          "chapter": 3,
+          "startMs": 402000
+        },
+        {
+          "chapter": 4,
+          "startMs": 586000
+        },
+        {
+          "chapter": 5,
+          "startMs": 1011000
+        },
+        {
+          "chapter": 6,
+          "startMs": 1307000
+        },
+        {
+          "chapter": 7,
+          "startMs": 1668000
+        },
+        {
+          "chapter": 8,
+          "startMs": 2095000
+        },
+        {
+          "chapter": 9,
+          "startMs": 2504000
+        },
+        {
+          "chapter": 10,
+          "startMs": 2764000
+        },
+        {
+          "chapter": 11,
+          "startMs": 3060000
+        },
+        {
+          "chapter": 12,
+          "startMs": 3563000
+        },
+        {
+          "chapter": 13,
+          "startMs": 3685000
+        },
+        {
+          "chapter": 14,
+          "startMs": 4409000
+        },
+        {
+          "chapter": 15,
+          "startMs": 5074000
+        },
+        {
+          "chapter": 16,
+          "startMs": 5413000
+        },
+        {
+          "chapter": 17,
+          "startMs": 5875000
+        },
+        {
+          "chapter": 18,
+          "startMs": 6079000
+        },
+        {
+          "chapter": 19,
+          "startMs": 6374000
+        },
+        {
+          "chapter": 20,
+          "startMs": 6784000
+        },
+        {
+          "chapter": 21,
+          "startMs": 7144000
+        },
+        {
+          "chapter": 22,
+          "startMs": 7397000
+        },
+        {
+          "chapter": 23,
+          "startMs": 7773000
+        },
+        {
+          "chapter": 24,
+          "startMs": 8298000
+        },
+        {
+          "chapter": 25,
+          "startMs": 8534000
+        },
+        {
+          "chapter": 26,
+          "startMs": 9152000
+        },
+        {
+          "chapter": 27,
+          "startMs": 9697000
+        }
+      ]
+    },
+    "Números": {
+      "chapters": [
+        {
+          "chapter": 1,
+          "startMs": 8000
+        },
+        {
+          "chapter": 2,
+          "startMs": 522000
+        },
+        {
+          "chapter": 3,
+          "startMs": 823000
+        },
+        {
+          "chapter": 4,
+          "startMs": 1327000
+        },
+        {
+          "chapter": 5,
+          "startMs": 1836000
+        },
+        {
+          "chapter": 6,
+          "startMs": 2184000
+        },
+        {
+          "chapter": 7,
+          "startMs": 2491000
+        },
+        {
+          "chapter": 8,
+          "startMs": 3408000
+        },
+        {
+          "chapter": 9,
+          "startMs": 3681000
+        },
+        {
+          "chapter": 10,
+          "startMs": 3953000
+        },
+        {
+          "chapter": 11,
+          "startMs": 4265000
+        },
+        {
+          "chapter": 12,
+          "startMs": 4701000
+        },
+        {
+          "chapter": 13,
+          "startMs": 4885000
+        },
+        {
+          "chapter": 14,
+          "startMs": 5181000
+        },
+        {
+          "chapter": 15,
+          "startMs": 5736000
+        },
+        {
+          "chapter": 16,
+          "startMs": 6194000
+        },
+        {
+          "chapter": 17,
+          "startMs": 6768000
+        },
+        {
+          "chapter": 18,
+          "startMs": 6918000
+        },
+        {
+          "chapter": 19,
+          "startMs": 7403000
+        },
+        {
+          "chapter": 20,
+          "startMs": 7733000
+        },
+        {
+          "chapter": 21,
+          "startMs": 8076000
+        },
+        {
+          "chapter": 22,
+          "startMs": 8465000
+        },
+        {
+          "chapter": 23,
+          "startMs": 8936000
+        },
+        {
+          "chapter": 24,
+          "startMs": 9269000
+        },
+        {
+          "chapter": 25,
+          "startMs": 9559000
+        },
+        {
+          "chapter": 26,
+          "startMs": 9749000
+        },
+        {
+          "chapter": 27,
+          "startMs": 10317000
+        },
+        {
+          "chapter": 28,
+          "startMs": 10575000
+        },
+        {
+          "chapter": 29,
+          "startMs": 10940000
+        },
+        {
+          "chapter": 30,
+          "startMs": 11419000
+        },
+        {
+          "chapter": 31,
+          "startMs": 11585000
+        },
+        {
+          "chapter": 32,
+          "startMs": 12046000
+        },
+        {
+          "chapter": 33,
+          "startMs": 12448000
+        },
+        {
+          "chapter": 34,
+          "startMs": 12833000
+        },
+        {
+          "chapter": 35,
+          "startMs": 13048000
+        },
+        {
+          "chapter": 36,
+          "startMs": 13445000
+        }
+      ]
+    },
+    "Deuteronômio": {
+      "chapters": [
+        {
+          "chapter": 1,
+          "startMs": 8000
+        },
+        {
+          "chapter": 2,
+          "startMs": 606000
+        },
+        {
+          "chapter": 3,
+          "startMs": 1047000
+        },
+        {
+          "chapter": 4,
+          "startMs": 1460000
+        },
+        {
+          "chapter": 5,
+          "startMs": 2193000
+        },
+        {
+          "chapter": 6,
+          "startMs": 2593000
+        },
+        {
+          "chapter": 7,
+          "startMs": 2910000
+        },
+        {
+          "chapter": 8,
+          "startMs": 3359000
+        },
+        {
+          "chapter": 9,
+          "startMs": 3646000
+        },
+        {
+          "chapter": 10,
+          "startMs": 4099000
+        },
+        {
+          "chapter": 11,
+          "startMs": 4384000
+        },
+        {
+          "chapter": 12,
+          "startMs": 4783000
+        },
+        {
+          "chapter": 13,
+          "startMs": 5263000
+        },
+        {
+          "chapter": 14,
+          "startMs": 5497000
+        },
+        {
+          "chapter": 15,
+          "startMs": 5780000
+        },
+        {
+          "chapter": 16,
+          "startMs": 6077000
+        },
+        {
+          "chapter": 17,
+          "startMs": 6373000
+        },
+        {
+          "chapter": 18,
+          "startMs": 6662000
+        },
+        {
+          "chapter": 19,
+          "startMs": 6918000
+        },
+        {
+          "chapter": 20,
+          "startMs": 7175000
+        },
+        {
+          "chapter": 21,
+          "startMs": 7427000
+        },
+        {
+          "chapter": 22,
+          "startMs": 7697000
+        },
+        {
+          "chapter": 23,
+          "startMs": 8011000
+        },
+        {
+          "chapter": 24,
+          "startMs": 8280000
+        },
+        {
+          "chapter": 25,
+          "startMs": 8550000
+        },
+        {
+          "chapter": 26,
+          "startMs": 8767000
+        },
+        {
+          "chapter": 27,
+          "startMs": 9033000
+        },
+        {
+          "chapter": 28,
+          "startMs": 9358000
+        },
+        {
+          "chapter": 29,
+          "startMs": 10241000
+        },
+        {
+          "chapter": 30,
+          "startMs": 10583000
+        },
+        {
+          "chapter": 31,
+          "startMs": 10878000
+        },
+        {
+          "chapter": 32,
+          "startMs": 11341000
+        },
+        {
+          "chapter": 33,
+          "startMs": 12010000
+        },
+        {
+          "chapter": 34,
+          "startMs": 12387000
+        }
+      ]
+    },
+    "Josué": {
+      "chapters": [
+        {
+          "chapter": 1,
+          "startMs": 8000
+        },
+        {
+          "chapter": 2,
+          "startMs": 206000
+        },
+        {
+          "chapter": 3,
+          "startMs": 457000
+        },
+        {
+          "chapter": 4,
+          "startMs": 656000
+        },
+        {
+          "chapter": 5,
+          "startMs": 909000
+        },
+        {
+          "chapter": 6,
+          "startMs": 1121000
+        },
+        {
+          "chapter": 7,
+          "startMs": 1505000
+        },
+        {
+          "chapter": 8,
+          "startMs": 1856000
+        },
+        {
+          "chapter": 9,
+          "startMs": 2269000
+        },
+        {
+          "chapter": 10,
+          "startMs": 2582000
+        },
+        {
+          "chapter": 11,
+          "startMs": 3114000
+        },
+        {
+          "chapter": 12,
+          "startMs": 3395000
+        },
+        {
+          "chapter": 13,
+          "startMs": 3586000
+        },
+        {
+          "chapter": 14,
+          "startMs": 3930000
+        },
+        {
+          "chapter": 15,
+          "startMs": 4121000
+        },
+        {
+          "chapter": 16,
+          "startMs": 4606000
+        },
+        {
+          "chapter": 17,
+          "startMs": 4706000
+        },
+        {
+          "chapter": 18,
+          "startMs": 4960000
+        },
+        {
+          "chapter": 19,
+          "startMs": 5271000
+        },
+        {
+          "chapter": 20,
+          "startMs": 5679000
+        },
+        {
+          "chapter": 21,
+          "startMs": 5810000
+        },
+        {
+          "chapter": 22,
+          "startMs": 6169000
+        },
+        {
+          "chapter": 23,
+          "startMs": 6658000
+        },
+        {
+          "chapter": 24,
+          "startMs": 6884000
+        }
+      ]
+    },
+    "Juízes": {
+      "chapters": [
+        {
+          "chapter": 1,
+          "startMs": 8000
+        },
+        {
+          "chapter": 2,
+          "startMs": 382000
+        },
+        {
+          "chapter": 3,
+          "startMs": 663000
+        },
+        {
+          "chapter": 4,
+          "startMs": 993000
+        },
+        {
+          "chapter": 5,
+          "startMs": 1279000
+        },
+        {
+          "chapter": 6,
+          "startMs": 1631000
+        },
+        {
+          "chapter": 7,
+          "startMs": 2138000
+        },
+        {
+          "chapter": 8,
+          "startMs": 2502000
+        },
+        {
+          "chapter": 9,
+          "startMs": 2895000
+        },
+        {
+          "chapter": 10,
+          "startMs": 3499000
+        },
+        {
+          "chapter": 11,
+          "startMs": 3702000
+        },
+        {
+          "chapter": 12,
+          "startMs": 4176000
+        },
+        {
+          "chapter": 13,
+          "startMs": 4357000
+        },
+        {
+          "chapter": 14,
+          "startMs": 4655000
+        },
+        {
+          "chapter": 15,
+          "startMs": 4911000
+        },
+        {
+          "chapter": 16,
+          "startMs": 5176000
+        },
+        {
+          "chapter": 17,
+          "startMs": 5619000
+        },
+        {
+          "chapter": 18,
+          "startMs": 5758000
+        },
+        {
+          "chapter": 19,
+          "startMs": 6124000
+        },
+        {
+          "chapter": 20,
+          "startMs": 6492000
+        },
+        {
+          "chapter": 21,
+          "startMs": 7034000
+        }
+      ]
+    },
+    "Rute": {
+      "chapters": [
+        {
+          "chapter": 1,
+          "startMs": 8000
+        },
+        {
+          "chapter": 2,
+          "startMs": 276000
+        },
+        {
+          "chapter": 3,
+          "startMs": 580000
+        },
+        {
+          "chapter": 4,
+          "startMs": 814000
+        }
+      ]
+    },
+    "1 Samuel": {
+      "chapters": [
+        {
+          "chapter": 1,
+          "startMs": 8000
+        },
+        {
+          "chapter": 2,
+          "startMs": 340000
+        },
+        {
+          "chapter": 3,
+          "startMs": 801000
+        },
+        {
+          "chapter": 4,
+          "startMs": 1083000
+        },
+        {
+          "chapter": 5,
+          "startMs": 1367000
+        },
+        {
+          "chapter": 6,
+          "startMs": 1545000
+        },
+        {
+          "chapter": 7,
+          "startMs": 1831000
+        },
+        {
+          "chapter": 8,
+          "startMs": 2076000
+        },
+        {
+          "chapter": 9,
+          "startMs": 2305000
+        },
+        {
+          "chapter": 10,
+          "startMs": 2665000
+        },
+        {
+          "chapter": 11,
+          "startMs": 3117000
+        },
+        {
+          "chapter": 12,
+          "startMs": 3307000
+        },
+        {
+          "chapter": 13,
+          "startMs": 3677000
+        },
+        {
+          "chapter": 14,
+          "startMs": 3958000
+        },
+        {
+          "chapter": 15,
+          "startMs": 4631000
+        },
+        {
+          "chapter": 16,
+          "startMs": 5066000
+        },
+        {
+          "chapter": 17,
+          "startMs": 5390000
+        },
+        {
+          "chapter": 18,
+          "startMs": 6019000
+        },
+        {
+          "chapter": 19,
+          "startMs": 6388000
+        },
+        {
+          "chapter": 20,
+          "startMs": 6696000
+        },
+        {
+          "chapter": 21,
+          "startMs": 7100000
+        },
+        {
+          "chapter": 22,
+          "startMs": 7283000
+        },
+        {
+          "chapter": 23,
+          "startMs": 7564000
+        },
+        {
+          "chapter": 24,
+          "startMs": 7875000
+        },
+        {
+          "chapter": 25,
+          "startMs": 8119000
+        },
+        {
+          "chapter": 26,
+          "startMs": 8602000
+        },
+        {
+          "chapter": 27,
+          "startMs": 8913000
+        },
+        {
+          "chapter": 28,
+          "startMs": 9058000
+        },
+        {
+          "chapter": 29,
+          "startMs": 9369000
+        },
+        {
+          "chapter": 30,
+          "startMs": 9520000
+        },
+        {
+          "chapter": 31,
+          "startMs": 9860000
+        }
+      ]
+    },
+    "2 Samuel": {
+      "chapters": [
+        {
+          "chapter": 1,
+          "startMs": 8000
+        },
+        {
+          "chapter": 2,
+          "startMs": 290000
+        },
+        {
+          "chapter": 3,
+          "startMs": 655000
+        },
+        {
+          "chapter": 4,
+          "startMs": 1100000
+        },
+        {
+          "chapter": 5,
+          "startMs": 1287000
+        },
+        {
+          "chapter": 6,
+          "startMs": 1572000
+        },
+        {
+          "chapter": 7,
+          "startMs": 1845000
+        },
+        {
+          "chapter": 8,
+          "startMs": 2202000
+        },
+        {
+          "chapter": 9,
+          "startMs": 2406000
+        },
+        {
+          "chapter": 10,
+          "startMs": 2589000
+        },
+        {
+          "chapter": 11,
+          "startMs": 2824000
+        },
+        {
+          "chapter": 12,
+          "startMs": 3128000
+        },
+        {
+          "chapter": 13,
+          "startMs": 3519000
+        },
+        {
+          "chapter": 14,
+          "startMs": 3969000
+        },
+        {
+          "chapter": 15,
+          "startMs": 4352000
+        },
+        {
+          "chapter": 16,
+          "startMs": 4727000
+        },
+        {
+          "chapter": 17,
+          "startMs": 5006000
+        },
+        {
+          "chapter": 18,
+          "startMs": 5352000
+        },
+        {
+          "chapter": 19,
+          "startMs": 5789000
+        },
+        {
+          "chapter": 20,
+          "startMs": 6295000
+        },
+        {
+          "chapter": 21,
+          "startMs": 6629000
+        },
+        {
+          "chapter": 22,
+          "startMs": 6924000
+        },
+        {
+          "chapter": 23,
+          "startMs": 7297000
+        },
+        {
+          "chapter": 24,
+          "startMs": 7695000
+        }
+      ]
+    },
+    "1 Reis": {
+      "chapters": [
+        {
+          "chapter": 1,
+          "startMs": 8000
+        },
+        {
+          "chapter": 2,
+          "startMs": 620000
+        },
+        {
+          "chapter": 3,
+          "startMs": 1171000
+        },
+        {
+          "chapter": 4,
+          "startMs": 1496000
+        },
+        {
+          "chapter": 5,
+          "startMs": 1843000
+        },
+        {
+          "chapter": 6,
+          "startMs": 2035000
+        },
+        {
+          "chapter": 7,
+          "startMs": 2385000
+        },
+        {
+          "chapter": 8,
+          "startMs": 2889000
+        },
+        {
+          "chapter": 9,
+          "startMs": 3658000
+        },
+        {
+          "chapter": 10,
+          "startMs": 4020000
+        },
+        {
+          "chapter": 11,
+          "startMs": 4374000
+        },
+        {
+          "chapter": 12,
+          "startMs": 4906000
+        },
+        {
+          "chapter": 13,
+          "startMs": 5298000
+        },
+        {
+          "chapter": 14,
+          "startMs": 5701000
+        },
+        {
+          "chapter": 15,
+          "startMs": 6075000
+        },
+        {
+          "chapter": 16,
+          "startMs": 6447000
+        },
+        {
+          "chapter": 17,
+          "startMs": 6832000
+        },
+        {
+          "chapter": 18,
+          "startMs": 7103000
+        },
+        {
+          "chapter": 19,
+          "startMs": 7723000
+        },
+        {
+          "chapter": 20,
+          "startMs": 8042000
+        },
+        {
+          "chapter": 21,
+          "startMs": 8608000
+        },
+        {
+          "chapter": 22,
+          "startMs": 8940000
+        }
+      ]
+    },
+    "2 Reis": {
+      "chapters": [
+        {
+          "chapter": 1,
+          "startMs": 8000
+        },
+        {
+          "chapter": 2,
+          "startMs": 257000
+        },
+        {
+          "chapter": 3,
+          "startMs": 610000
+        },
+        {
+          "chapter": 4,
+          "startMs": 940000
+        },
+        {
+          "chapter": 5,
+          "startMs": 1503000
+        },
+        {
+          "chapter": 6,
+          "startMs": 1873000
+        },
+        {
+          "chapter": 7,
+          "startMs": 2267000
+        },
+        {
+          "chapter": 8,
+          "startMs": 2564000
+        },
+        {
+          "chapter": 9,
+          "startMs": 2929000
+        },
+        {
+          "chapter": 10,
+          "startMs": 3391000
+        },
+        {
+          "chapter": 11,
+          "startMs": 3902000
+        },
+        {
+          "chapter": 12,
+          "startMs": 4134000
+        },
+        {
+          "chapter": 13,
+          "startMs": 4397000
+        },
+        {
+          "chapter": 14,
+          "startMs": 4741000
+        },
+        {
+          "chapter": 15,
+          "startMs": 5104000
+        },
+        {
+          "chapter": 16,
+          "startMs": 5553000
+        },
+        {
+          "chapter": 17,
+          "startMs": 5810000
+        },
+        {
+          "chapter": 18,
+          "startMs": 6340000
+        },
+        {
+          "chapter": 19,
+          "startMs": 6833000
+        },
+        {
+          "chapter": 20,
+          "startMs": 7317000
+        },
+        {
+          "chapter": 21,
+          "startMs": 7606000
+        },
+        {
+          "chapter": 22,
+          "startMs": 7915000
+        },
+        {
+          "chapter": 23,
+          "startMs": 8186000
+        },
+        {
+          "chapter": 24,
+          "startMs": 8769000
+        },
+        {
+          "chapter": 25,
+          "startMs": 9020000
+        }
+      ]
+    },
+    "1 Crônicas": {
+      "chapters": [
+        {
+          "chapter": 1,
+          "startMs": 8000
+        },
+        {
+          "chapter": 2,
+          "startMs": 384000
+        },
+        {
+          "chapter": 3,
+          "startMs": 820000
+        },
+        {
+          "chapter": 4,
+          "startMs": 1039000
+        },
+        {
+          "chapter": 5,
+          "startMs": 1455000
+        },
+        {
+          "chapter": 6,
+          "startMs": 1745000
+        },
+        {
+          "chapter": 7,
+          "startMs": 2291000
+        },
+        {
+          "chapter": 8,
+          "startMs": 2676000
+        },
+        {
+          "chapter": 9,
+          "startMs": 2950000
+        },
+        {
+          "chapter": 10,
+          "startMs": 3383000
+        },
+        {
+          "chapter": 11,
+          "startMs": 3539000
+        },
+        {
+          "chapter": 12,
+          "startMs": 3956000
+        },
+        {
+          "chapter": 13,
+          "startMs": 4352000
+        },
+        {
+          "chapter": 14,
+          "startMs": 4501000
+        },
+        {
+          "chapter": 15,
+          "startMs": 4664000
+        },
+        {
+          "chapter": 16,
+          "startMs": 5000000
+        },
+        {
+          "chapter": 17,
+          "startMs": 5399000
+        },
+        {
+          "chapter": 18,
+          "startMs": 5736000
+        },
+        {
+          "chapter": 19,
+          "startMs": 5930000
+        },
+        {
+          "chapter": 20,
+          "startMs": 6183000
+        },
+        {
+          "chapter": 21,
+          "startMs": 6297000
+        },
+        {
+          "chapter": 22,
+          "startMs": 6637000
+        },
+        {
+          "chapter": 23,
+          "startMs": 6878000
+        },
+        {
+          "chapter": 24,
+          "startMs": 7193000
+        },
+        {
+          "chapter": 25,
+          "startMs": 7472000
+        },
+        {
+          "chapter": 26,
+          "startMs": 7741000
+        },
+        {
+          "chapter": 27,
+          "startMs": 8058000
+        },
+        {
+          "chapter": 28,
+          "startMs": 8406000
+        },
+        {
+          "chapter": 29,
+          "startMs": 8705000
+        }
+      ]
+    },
+    "2 Crônicas": {
+      "chapters": [
+        {
+          "chapter": 1,
+          "startMs": 8000
+        },
+        {
+          "chapter": 2,
+          "startMs": 219000
+        },
+        {
+          "chapter": 3,
+          "startMs": 460000
+        },
+        {
+          "chapter": 4,
+          "startMs": 641000
+        },
+        {
+          "chapter": 5,
+          "startMs": 869000
+        },
+        {
+          "chapter": 6,
+          "startMs": 1060000
+        },
+        {
+          "chapter": 7,
+          "startMs": 1591000
+        },
+        {
+          "chapter": 8,
+          "startMs": 1925000
+        },
+        {
+          "chapter": 9,
+          "startMs": 2144000
+        },
+        {
+          "chapter": 10,
+          "startMs": 2512000
+        },
+        {
+          "chapter": 11,
+          "startMs": 2730000
+        },
+        {
+          "chapter": 12,
+          "startMs": 2959000
+        },
+        {
+          "chapter": 13,
+          "startMs": 3168000
+        },
+        {
+          "chapter": 14,
+          "startMs": 3443000
+        },
+        {
+          "chapter": 15,
+          "startMs": 3639000
+        },
+        {
+          "chapter": 16,
+          "startMs": 3866000
+        },
+        {
+          "chapter": 17,
+          "startMs": 4048000
+        },
+        {
+          "chapter": 18,
+          "startMs": 4250000
+        },
+        {
+          "chapter": 19,
+          "startMs": 4685000
+        },
+        {
+          "chapter": 20,
+          "startMs": 4839000
+        },
+        {
+          "chapter": 21,
+          "startMs": 5306000
+        },
+        {
+          "chapter": 22,
+          "startMs": 5567000
+        },
+        {
+          "chapter": 23,
+          "startMs": 5761000
+        },
+        {
+          "chapter": 24,
+          "startMs": 6061000
+        },
+        {
+          "chapter": 25,
+          "startMs": 6439000
+        },
+        {
+          "chapter": 26,
+          "startMs": 6828000
+        },
+        {
+          "chapter": 27,
+          "startMs": 7134000
+        },
+        {
+          "chapter": 28,
+          "startMs": 7238000
+        },
+        {
+          "chapter": 29,
+          "startMs": 7607000
+        },
+        {
+          "chapter": 30,
+          "startMs": 8085000
+        },
+        {
+          "chapter": 31,
+          "startMs": 8486000
+        },
+        {
+          "chapter": 32,
+          "startMs": 8830000
+        },
+        {
+          "chapter": 33,
+          "startMs": 9271000
+        },
+        {
+          "chapter": 34,
+          "startMs": 9596000
+        },
+        {
+          "chapter": 35,
+          "startMs": 10063000
+        },
+        {
+          "chapter": 36,
+          "startMs": 10437000
+        }
+      ]
+    },
+    "Esdras": {
+      "chapters": [
+        {
+          "chapter": 1,
+          "startMs": 8000
+        },
+        {
+          "chapter": 2,
+          "startMs": 158000
+        },
+        {
+          "chapter": 3,
+          "startMs": 566000
+        },
+        {
+          "chapter": 4,
+          "startMs": 774000
+        },
+        {
+          "chapter": 5,
+          "startMs": 1083000
+        },
+        {
+          "chapter": 6,
+          "startMs": 1278000
+        },
+        {
+          "chapter": 7,
+          "startMs": 1593000
+        },
+        {
+          "chapter": 8,
+          "startMs": 1953000
+        },
+        {
+          "chapter": 9,
+          "startMs": 2342000
+        },
+        {
+          "chapter": 10,
+          "startMs": 2596000
+        }
+      ]
+    },
+    "Neemias": {
+      "chapters": [
+        {
+          "chapter": 1,
+          "startMs": 8000
+        },
+        {
+          "chapter": 2,
+          "startMs": 161000
+        },
+        {
+          "chapter": 3,
+          "startMs": 430000
+        },
+        {
+          "chapter": 4,
+          "startMs": 796000
+        },
+        {
+          "chapter": 5,
+          "startMs": 1086000
+        },
+        {
+          "chapter": 6,
+          "startMs": 1331000
+        },
+        {
+          "chapter": 7,
+          "startMs": 1568000
+        },
+        {
+          "chapter": 8,
+          "startMs": 2039000
+        },
+        {
+          "chapter": 9,
+          "startMs": 2342000
+        },
+        {
+          "chapter": 10,
+          "startMs": 2929000
+        },
+        {
+          "chapter": 11,
+          "startMs": 3247000
+        },
+        {
+          "chapter": 12,
+          "startMs": 3623000
+        },
+        {
+          "chapter": 13,
+          "startMs": 4095000
+        }
+      ]
+    },
+    "Ester": {
+      "chapters": [
+        {
+          "chapter": 1,
+          "startMs": 8000
+        },
+        {
+          "chapter": 2,
+          "startMs": 310000
+        },
+        {
+          "chapter": 3,
+          "startMs": 617000
+        },
+        {
+          "chapter": 4,
+          "startMs": 861000
+        },
+        {
+          "chapter": 5,
+          "startMs": 1077000
+        },
+        {
+          "chapter": 6,
+          "startMs": 1246000
+        },
+        {
+          "chapter": 7,
+          "startMs": 1449000
+        },
+        {
+          "chapter": 8,
+          "startMs": 1590000
+        },
+        {
+          "chapter": 9,
+          "startMs": 1847000
+        },
+        {
+          "chapter": 10,
+          "startMs": 2233000
+        }
+      ]
+    },
+    "Jó": {
+      "chapters": [
+        {
+          "chapter": 1,
+          "startMs": 8000
+        },
+        {
+          "chapter": 2,
+          "startMs": 274000
+        },
+        {
+          "chapter": 3,
+          "startMs": 466000
+        },
+        {
+          "chapter": 4,
+          "startMs": 684000
+        },
+        {
+          "chapter": 5,
+          "startMs": 833000
+        },
+        {
+          "chapter": 6,
+          "startMs": 1053000
+        },
+        {
+          "chapter": 7,
+          "startMs": 1317000
+        },
+        {
+          "chapter": 8,
+          "startMs": 1532000
+        },
+        {
+          "chapter": 9,
+          "startMs": 1680000
+        },
+        {
+          "chapter": 10,
+          "startMs": 1995000
+        },
+        {
+          "chapter": 11,
+          "startMs": 2215000
+        },
+        {
+          "chapter": 12,
+          "startMs": 2368000
+        },
+        {
+          "chapter": 13,
+          "startMs": 2575000
+        },
+        {
+          "chapter": 14,
+          "startMs": 2821000
+        },
+        {
+          "chapter": 15,
+          "startMs": 3019000
+        },
+        {
+          "chapter": 16,
+          "startMs": 3272000
+        },
+        {
+          "chapter": 17,
+          "startMs": 3480000
+        },
+        {
+          "chapter": 18,
+          "startMs": 3633000
+        },
+        {
+          "chapter": 19,
+          "startMs": 3761000
+        },
+        {
+          "chapter": 20,
+          "startMs": 3983000
+        },
+        {
+          "chapter": 21,
+          "startMs": 4184000
+        },
+        {
+          "chapter": 22,
+          "startMs": 4456000
+        },
+        {
+          "chapter": 23,
+          "startMs": 4670000
+        },
+        {
+          "chapter": 24,
+          "startMs": 4801000
+        },
+        {
+          "chapter": 25,
+          "startMs": 5003000
+        },
+        {
+          "chapter": 26,
+          "startMs": 5044000
+        },
+        {
+          "chapter": 27,
+          "startMs": 5150000
+        },
+        {
+          "chapter": 28,
+          "startMs": 5318000
+        },
+        {
+          "chapter": 29,
+          "startMs": 5536000
+        },
+        {
+          "chapter": 30,
+          "startMs": 5722000
+        },
+        {
+          "chapter": 31,
+          "startMs": 5969000
+        },
+        {
+          "chapter": 32,
+          "startMs": 6290000
+        },
+        {
+          "chapter": 33,
+          "startMs": 6466000
+        },
+        {
+          "chapter": 34,
+          "startMs": 6671000
+        },
+        {
+          "chapter": 35,
+          "startMs": 6919000
+        },
+        {
+          "chapter": 36,
+          "startMs": 7040000
+        },
+        {
+          "chapter": 37,
+          "startMs": 7258000
+        },
+        {
+          "chapter": 38,
+          "startMs": 7439000
+        },
+        {
+          "chapter": 39,
+          "startMs": 7746000
+        },
+        {
+          "chapter": 40,
+          "startMs": 7972000
+        },
+        {
+          "chapter": 41,
+          "startMs": 8169000
+        },
+        {
+          "chapter": 42,
+          "startMs": 8430000
+        }
+      ]
+    },
+    "Salmos": {
+      "chapters": [
+        {
+          "chapter": 1,
+          "startMs": 8000
+        },
+        {
+          "chapter": 2,
+          "startMs": 68000
+        },
+        {
+          "chapter": 3,
+          "startMs": 181000
+        },
+        {
+          "chapter": 4,
+          "startMs": 253000
+        },
+        {
+          "chapter": 5,
+          "startMs": 349000
+        },
+        {
+          "chapter": 6,
+          "startMs": 477000
+        },
+        {
+          "chapter": 7,
+          "startMs": 570000
+        },
+        {
+          "chapter": 8,
+          "startMs": 728000
+        },
+        {
+          "chapter": 9,
+          "startMs": 815000
+        },
+        {
+          "chapter": 10,
+          "startMs": 986000
+        },
+        {
+          "chapter": 11,
+          "startMs": 1155000
+        },
+        {
+          "chapter": 12,
+          "startMs": 1241000
+        },
+        {
+          "chapter": 13,
+          "startMs": 1322000
+        },
+        {
+          "chapter": 14,
+          "startMs": 1376000
+        },
+        {
+          "chapter": 15,
+          "startMs": 1479000
+        },
+        {
+          "chapter": 16,
+          "startMs": 1522000
+        },
+        {
+          "chapter": 17,
+          "startMs": 1624000
+        },
+        {
+          "chapter": 18,
+          "startMs": 1770000
+        },
+        {
+          "chapter": 19,
+          "startMs": 2197000
+        },
+        {
+          "chapter": 20,
+          "startMs": 2365000
+        },
+        {
+          "chapter": 21,
+          "startMs": 2449000
+        },
+        {
+          "chapter": 22,
+          "startMs": 2550000
+        },
+        {
+          "chapter": 23,
+          "startMs": 2828000
+        },
+        {
+          "chapter": 24,
+          "startMs": 2892000
+        },
+        {
+          "chapter": 25,
+          "startMs": 2981000
+        },
+        {
+          "chapter": 26,
+          "startMs": 3174000
+        },
+        {
+          "chapter": 27,
+          "startMs": 3271000
+        },
+        {
+          "chapter": 28,
+          "startMs": 3424000
+        },
+        {
+          "chapter": 29,
+          "startMs": 3522000
+        },
+        {
+          "chapter": 30,
+          "startMs": 3615000
+        },
+        {
+          "chapter": 31,
+          "startMs": 3727000
+        },
+        {
+          "chapter": 32,
+          "startMs": 3951000
+        },
+        {
+          "chapter": 33,
+          "startMs": 4062000
+        },
+        {
+          "chapter": 34,
+          "startMs": 4225000
+        },
+        {
+          "chapter": 35,
+          "startMs": 4400000
+        },
+        {
+          "chapter": 36,
+          "startMs": 4649000
+        },
+        {
+          "chapter": 37,
+          "startMs": 4748000
+        },
+        {
+          "chapter": 38,
+          "startMs": 5068000
+        },
+        {
+          "chapter": 39,
+          "startMs": 5229000
+        },
+        {
+          "chapter": 40,
+          "startMs": 5351000
+        },
+        {
+          "chapter": 41,
+          "startMs": 5567000
+        },
+        {
+          "chapter": 42,
+          "startMs": 5689000
+        },
+        {
+          "chapter": 43,
+          "startMs": 5839000
+        },
+        {
+          "chapter": 44,
+          "startMs": 5915000
+        },
+        {
+          "chapter": 45,
+          "startMs": 6099000
+        },
+        {
+          "chapter": 46,
+          "startMs": 6262000
+        },
+        {
+          "chapter": 47,
+          "startMs": 6363000
+        },
+        {
+          "chapter": 48,
+          "startMs": 6426000
+        },
+        {
+          "chapter": 49,
+          "startMs": 6553000
+        },
+        {
+          "chapter": 50,
+          "startMs": 6708000
+        },
+        {
+          "chapter": 51,
+          "startMs": 6888000
+        },
+        {
+          "chapter": 52,
+          "startMs": 7058000
+        },
+        {
+          "chapter": 53,
+          "startMs": 7133000
+        },
+        {
+          "chapter": 54,
+          "startMs": 7233000
+        },
+        {
+          "chapter": 55,
+          "startMs": 7295000
+        },
+        {
+          "chapter": 56,
+          "startMs": 7499000
+        },
+        {
+          "chapter": 57,
+          "startMs": 7607000
+        },
+        {
+          "chapter": 58,
+          "startMs": 7713000
+        },
+        {
+          "chapter": 59,
+          "startMs": 7803000
+        },
+        {
+          "chapter": 60,
+          "startMs": 7952000
+        },
+        {
+          "chapter": 61,
+          "startMs": 8063000
+        },
+        {
+          "chapter": 62,
+          "startMs": 8121000
+        },
+        {
+          "chapter": 63,
+          "startMs": 8246000
+        },
+        {
+          "chapter": 64,
+          "startMs": 8332000
+        },
+        {
+          "chapter": 65,
+          "startMs": 8410000
+        },
+        {
+          "chapter": 66,
+          "startMs": 8542000
+        },
+        {
+          "chapter": 67,
+          "startMs": 8684000
+        },
+        {
+          "chapter": 68,
+          "startMs": 8760000
+        },
+        {
+          "chapter": 69,
+          "startMs": 9065000
+        },
+        {
+          "chapter": 70,
+          "startMs": 9393000
+        },
+        {
+          "chapter": 71,
+          "startMs": 9454000
+        },
+        {
+          "chapter": 72,
+          "startMs": 9684000
+        },
+        {
+          "chapter": 73,
+          "startMs": 9850000
+        },
+        {
+          "chapter": 74,
+          "startMs": 10031000
+        },
+        {
+          "chapter": 75,
+          "startMs": 10218000
+        },
+        {
+          "chapter": 76,
+          "startMs": 10301000
+        },
+        {
+          "chapter": 77,
+          "startMs": 10402000
+        },
+        {
+          "chapter": 78,
+          "startMs": 10561000
+        },
+        {
+          "chapter": 79,
+          "startMs": 11116000
+        },
+        {
+          "chapter": 80,
+          "startMs": 11243000
+        },
+        {
+          "chapter": 81,
+          "startMs": 11404000
+        },
+        {
+          "chapter": 82,
+          "startMs": 11534000
+        },
+        {
+          "chapter": 83,
+          "startMs": 11597000
+        },
+        {
+          "chapter": 84,
+          "startMs": 11717000
+        },
+        {
+          "chapter": 85,
+          "startMs": 11838000
+        },
+        {
+          "chapter": 86,
+          "startMs": 11943000
+        },
+        {
+          "chapter": 87,
+          "startMs": 12107000
+        },
+        {
+          "chapter": 88,
+          "startMs": 12170000
+        },
+        {
+          "chapter": 89,
+          "startMs": 12320000
+        },
+        {
+          "chapter": 90,
+          "startMs": 12726000
+        },
+        {
+          "chapter": 91,
+          "startMs": 12876000
+        },
+        {
+          "chapter": 92,
+          "startMs": 13016000
+        },
+        {
+          "chapter": 93,
+          "startMs": 13126000
+        },
+        {
+          "chapter": 94,
+          "startMs": 13179000
+        },
+        {
+          "chapter": 95,
+          "startMs": 13338000
+        },
+        {
+          "chapter": 96,
+          "startMs": 13437000
+        },
+        {
+          "chapter": 97,
+          "startMs": 13541000
+        },
+        {
+          "chapter": 98,
+          "startMs": 13656000
+        },
+        {
+          "chapter": 99,
+          "startMs": 13745000
+        },
+        {
+          "chapter": 100,
+          "startMs": 13829000
+        },
+        {
+          "chapter": 101,
+          "startMs": 13877000
+        },
+        {
+          "chapter": 102,
+          "startMs": 13958000
+        },
+        {
+          "chapter": 103,
+          "startMs": 14171000
+        },
+        {
+          "chapter": 104,
+          "startMs": 14333000
+        },
+        {
+          "chapter": 105,
+          "startMs": 14629000
+        },
+        {
+          "chapter": 106,
+          "startMs": 14927000
+        },
+        {
+          "chapter": 107,
+          "startMs": 15300000
+        },
+        {
+          "chapter": 108,
+          "startMs": 15599000
+        },
+        {
+          "chapter": 109,
+          "startMs": 15711000
+        },
+        {
+          "chapter": 110,
+          "startMs": 15958000
+        },
+        {
+          "chapter": 111,
+          "startMs": 16032000
+        },
+        {
+          "chapter": 112,
+          "startMs": 16114000
+        },
+        {
+          "chapter": 113,
+          "startMs": 16193000
+        },
+        {
+          "chapter": 114,
+          "startMs": 16261000
+        },
+        {
+          "chapter": 115,
+          "startMs": 16323000
+        },
+        {
+          "chapter": 116,
+          "startMs": 16471000
+        },
+        {
+          "chapter": 117,
+          "startMs": 16627000
+        },
+        {
+          "chapter": 118,
+          "startMs": 16647000
+        },
+        {
+          "chapter": 119,
+          "startMs": 16840000
+        },
+        {
+          "chapter": 120,
+          "startMs": 18156000
+        },
+        {
+          "chapter": 121,
+          "startMs": 18206000
+        },
+        {
+          "chapter": 122,
+          "startMs": 18267000
+        },
+        {
+          "chapter": 123,
+          "startMs": 18338000
+        },
+        {
+          "chapter": 124,
+          "startMs": 18380000
+        },
+        {
+          "chapter": 125,
+          "startMs": 18443000
+        },
+        {
+          "chapter": 126,
+          "startMs": 18496000
+        },
+        {
+          "chapter": 127,
+          "startMs": 18554000
+        },
+        {
+          "chapter": 128,
+          "startMs": 18613000
+        },
+        {
+          "chapter": 129,
+          "startMs": 18670000
+        },
+        {
+          "chapter": 130,
+          "startMs": 18724000
+        },
+        {
+          "chapter": 131,
+          "startMs": 18796000
+        },
+        {
+          "chapter": 132,
+          "startMs": 18836000
+        },
+        {
+          "chapter": 133,
+          "startMs": 18979000
+        },
+        {
+          "chapter": 134,
+          "startMs": 19014000
+        },
+        {
+          "chapter": 135,
+          "startMs": 19045000
+        },
+        {
+          "chapter": 136,
+          "startMs": 19189000
+        },
+        {
+          "chapter": 137,
+          "startMs": 19357000
+        },
+        {
+          "chapter": 138,
+          "startMs": 19447000
+        },
+        {
+          "chapter": 139,
+          "startMs": 19545000
+        },
+        {
+          "chapter": 140,
+          "startMs": 19776000
+        },
+        {
+          "chapter": 141,
+          "startMs": 19876000
+        },
+        {
+          "chapter": 142,
+          "startMs": 19973000
+        },
+        {
+          "chapter": 143,
+          "startMs": 20051000
+        },
+        {
+          "chapter": 144,
+          "startMs": 20173000
+        },
+        {
+          "chapter": 145,
+          "startMs": 20296000
+        },
+        {
+          "chapter": 146,
+          "startMs": 20466000
+        },
+        {
+          "chapter": 147,
+          "startMs": 20550000
+        },
+        {
+          "chapter": 148,
+          "startMs": 20690000
+        },
+        {
+          "chapter": 149,
+          "startMs": 20824000
+        },
+        {
+          "chapter": 150,
+          "startMs": 20904000
+        }
+      ]
+    },
+    "Provérbios": {
+      "chapters": [
+        {
+          "chapter": 1,
+          "startMs": 8000
+        },
+        {
+          "chapter": 2,
+          "startMs": 253000
+        },
+        {
+          "chapter": 3,
+          "startMs": 424000
+        },
+        {
+          "chapter": 4,
+          "startMs": 693000
+        },
+        {
+          "chapter": 5,
+          "startMs": 922000
+        },
+        {
+          "chapter": 6,
+          "startMs": 1106000
+        },
+        {
+          "chapter": 7,
+          "startMs": 1374000
+        },
+        {
+          "chapter": 8,
+          "startMs": 1560000
+        },
+        {
+          "chapter": 9,
+          "startMs": 1802000
+        },
+        {
+          "chapter": 10,
+          "startMs": 1955000
+        },
+        {
+          "chapter": 11,
+          "startMs": 2210000
+        },
+        {
+          "chapter": 12,
+          "startMs": 2459000
+        },
+        {
+          "chapter": 13,
+          "startMs": 2676000
+        },
+        {
+          "chapter": 14,
+          "startMs": 2879000
+        },
+        {
+          "chapter": 15,
+          "startMs": 3156000
+        },
+        {
+          "chapter": 16,
+          "startMs": 3436000
+        },
+        {
+          "chapter": 17,
+          "startMs": 3698000
+        },
+        {
+          "chapter": 18,
+          "startMs": 3923000
+        },
+        {
+          "chapter": 19,
+          "startMs": 4118000
+        },
+        {
+          "chapter": 20,
+          "startMs": 4364000
+        },
+        {
+          "chapter": 21,
+          "startMs": 4608000
+        },
+        {
+          "chapter": 22,
+          "startMs": 4871000
+        },
+        {
+          "chapter": 23,
+          "startMs": 5105000
+        },
+        {
+          "chapter": 24,
+          "startMs": 5343000
+        },
+        {
+          "chapter": 25,
+          "startMs": 5605000
+        },
+        {
+          "chapter": 26,
+          "startMs": 5820000
+        },
+        {
+          "chapter": 27,
+          "startMs": 6030000
+        },
+        {
+          "chapter": 28,
+          "startMs": 6244000
+        },
+        {
+          "chapter": 29,
+          "startMs": 6489000
+        },
+        {
+          "chapter": 30,
+          "startMs": 6729000
+        },
+        {
+          "chapter": 31,
+          "startMs": 7008000
+        }
+      ]
+    },
+    "Eclesiastes": {
+      "chapters": [
+        {
+          "chapter": 1,
+          "startMs": 9000
+        },
+        {
+          "chapter": 2,
+          "startMs": 187000
+        },
+        {
+          "chapter": 3,
+          "startMs": 485000
+        },
+        {
+          "chapter": 4,
+          "startMs": 697000
+        },
+        {
+          "chapter": 5,
+          "startMs": 867000
+        },
+        {
+          "chapter": 6,
+          "startMs": 1103000
+        },
+        {
+          "chapter": 7,
+          "startMs": 1239000
+        },
+        {
+          "chapter": 8,
+          "startMs": 1517000
+        },
+        {
+          "chapter": 9,
+          "startMs": 1736000
+        },
+        {
+          "chapter": 10,
+          "startMs": 1984000
+        },
+        {
+          "chapter": 11,
+          "startMs": 2184000
+        },
+        {
+          "chapter": 12,
+          "startMs": 2311000
+        }
+      ]
+    },
+    "Cânticos": {
+      "chapters": [
+        {
+          "chapter": 1,
+          "startMs": 8000
+        },
+        {
+          "chapter": 2,
+          "startMs": 187000
+        },
+        {
+          "chapter": 3,
+          "startMs": 384000
+        },
+        {
+          "chapter": 4,
+          "startMs": 518000
+        },
+        {
+          "chapter": 5,
+          "startMs": 695000
+        },
+        {
+          "chapter": 6,
+          "startMs": 897000
+        },
+        {
+          "chapter": 7,
+          "startMs": 1060000
+        },
+        {
+          "chapter": 8,
+          "startMs": 1221000
+        }
+      ]
+    },
+    "Isaías": {
+      "chapters": [
+        {
+          "chapter": 1,
+          "startMs": 8000
+        },
+        {
+          "chapter": 2,
+          "startMs": 445000
+        },
+        {
+          "chapter": 3,
+          "startMs": 694000
+        },
+        {
+          "chapter": 4,
+          "startMs": 966000
+        },
+        {
+          "chapter": 5,
+          "startMs": 1056000
+        },
+        {
+          "chapter": 6,
+          "startMs": 1466000
+        },
+        {
+          "chapter": 7,
+          "startMs": 1682000
+        },
+        {
+          "chapter": 8,
+          "startMs": 1990000
+        },
+        {
+          "chapter": 9,
+          "startMs": 2254000
+        },
+        {
+          "chapter": 10,
+          "startMs": 2557000
+        },
+        {
+          "chapter": 11,
+          "startMs": 2963000
+        },
+        {
+          "chapter": 12,
+          "startMs": 3194000
+        },
+        {
+          "chapter": 13,
+          "startMs": 3273000
+        },
+        {
+          "chapter": 14,
+          "startMs": 3539000
+        },
+        {
+          "chapter": 15,
+          "startMs": 3944000
+        },
+        {
+          "chapter": 16,
+          "startMs": 4079000
+        },
+        {
+          "chapter": 17,
+          "startMs": 4319000
+        },
+        {
+          "chapter": 18,
+          "startMs": 4533000
+        },
+        {
+          "chapter": 19,
+          "startMs": 4650000
+        },
+        {
+          "chapter": 20,
+          "startMs": 4958000
+        },
+        {
+          "chapter": 21,
+          "startMs": 5052000
+        },
+        {
+          "chapter": 22,
+          "startMs": 5266000
+        },
+        {
+          "chapter": 23,
+          "startMs": 5587000
+        },
+        {
+          "chapter": 24,
+          "startMs": 5824000
+        },
+        {
+          "chapter": 25,
+          "startMs": 6083000
+        },
+        {
+          "chapter": 26,
+          "startMs": 6252000
+        },
+        {
+          "chapter": 27,
+          "startMs": 6513000
+        },
+        {
+          "chapter": 28,
+          "startMs": 6701000
+        },
+        {
+          "chapter": 29,
+          "startMs": 7073000
+        },
+        {
+          "chapter": 30,
+          "startMs": 7409000
+        },
+        {
+          "chapter": 31,
+          "startMs": 7869000
+        },
+        {
+          "chapter": 32,
+          "startMs": 8021000
+        },
+        {
+          "chapter": 33,
+          "startMs": 8236000
+        },
+        {
+          "chapter": 34,
+          "startMs": 8561000
+        },
+        {
+          "chapter": 35,
+          "startMs": 8805000
+        },
+        {
+          "chapter": 36,
+          "startMs": 8954000
+        },
+        {
+          "chapter": 37,
+          "startMs": 9255000
+        },
+        {
+          "chapter": 38,
+          "startMs": 9757000
+        },
+        {
+          "chapter": 39,
+          "startMs": 10029000
+        },
+        {
+          "chapter": 40,
+          "startMs": 10174000
+        },
+        {
+          "chapter": 41,
+          "startMs": 10544000
+        },
+        {
+          "chapter": 42,
+          "startMs": 10986000
+        },
+        {
+          "chapter": 43,
+          "startMs": 11317000
+        },
+        {
+          "chapter": 44,
+          "startMs": 11681000
+        },
+        {
+          "chapter": 45,
+          "startMs": 12107000
+        },
+        {
+          "chapter": 46,
+          "startMs": 12506000
+        },
+        {
+          "chapter": 47,
+          "startMs": 12688000
+        },
+        {
+          "chapter": 48,
+          "startMs": 12913000
+        },
+        {
+          "chapter": 49,
+          "startMs": 13218000
+        },
+        {
+          "chapter": 50,
+          "startMs": 13628000
+        },
+        {
+          "chapter": 51,
+          "startMs": 13819000
+        },
+        {
+          "chapter": 52,
+          "startMs": 14180000
+        },
+        {
+          "chapter": 53,
+          "startMs": 14391000
+        },
+        {
+          "chapter": 54,
+          "startMs": 14611000
+        },
+        {
+          "chapter": 55,
+          "startMs": 14847000
+        },
+        {
+          "chapter": 56,
+          "startMs": 15053000
+        },
+        {
+          "chapter": 57,
+          "startMs": 15247000
+        },
+        {
+          "chapter": 58,
+          "startMs": 15543000
+        },
+        {
+          "chapter": 59,
+          "startMs": 15808000
+        },
+        {
+          "chapter": 60,
+          "startMs": 16107000
+        },
+        {
+          "chapter": 61,
+          "startMs": 16414000
+        },
+        {
+          "chapter": 62,
+          "startMs": 16599000
+        },
+        {
+          "chapter": 63,
+          "startMs": 16772000
+        },
+        {
+          "chapter": 64,
+          "startMs": 17029000
+        },
+        {
+          "chapter": 65,
+          "startMs": 17168000
+        },
+        {
+          "chapter": 66,
+          "startMs": 17547000
+        }
+      ]
+    },
+    "Jeremias": {
+      "chapters": [
+        {
+          "chapter": 1,
+          "startMs": 9000
+        },
+        {
+          "chapter": 2,
+          "startMs": 268000
+        },
+        {
+          "chapter": 3,
+          "startMs": 874000
+        },
+        {
+          "chapter": 4,
+          "startMs": 1279000
+        },
+        {
+          "chapter": 5,
+          "startMs": 1723000
+        },
+        {
+          "chapter": 6,
+          "startMs": 2171000
+        },
+        {
+          "chapter": 7,
+          "startMs": 2627000
+        },
+        {
+          "chapter": 8,
+          "startMs": 3112000
+        },
+        {
+          "chapter": 9,
+          "startMs": 3469000
+        },
+        {
+          "chapter": 10,
+          "startMs": 3859000
+        },
+        {
+          "chapter": 11,
+          "startMs": 4162000
+        },
+        {
+          "chapter": 12,
+          "startMs": 4524000
+        },
+        {
+          "chapter": 13,
+          "startMs": 4791000
+        },
+        {
+          "chapter": 14,
+          "startMs": 5134000
+        },
+        {
+          "chapter": 15,
+          "startMs": 5480000
+        },
+        {
+          "chapter": 16,
+          "startMs": 5813000
+        },
+        {
+          "chapter": 17,
+          "startMs": 6132000
+        },
+        {
+          "chapter": 18,
+          "startMs": 6510000
+        },
+        {
+          "chapter": 19,
+          "startMs": 6807000
+        },
+        {
+          "chapter": 20,
+          "startMs": 7038000
+        },
+        {
+          "chapter": 21,
+          "startMs": 7291000
+        },
+        {
+          "chapter": 22,
+          "startMs": 7494000
+        },
+        {
+          "chapter": 23,
+          "startMs": 7894000
+        },
+        {
+          "chapter": 24,
+          "startMs": 8506000
+        },
+        {
+          "chapter": 25,
+          "startMs": 8658000
+        },
+        {
+          "chapter": 26,
+          "startMs": 9135000
+        },
+        {
+          "chapter": 27,
+          "startMs": 9475000
+        },
+        {
+          "chapter": 28,
+          "startMs": 9761000
+        },
+        {
+          "chapter": 29,
+          "startMs": 9997000
+        },
+        {
+          "chapter": 30,
+          "startMs": 10445000
+        },
+        {
+          "chapter": 31,
+          "startMs": 10776000
+        },
+        {
+          "chapter": 32,
+          "startMs": 11374000
+        },
+        {
+          "chapter": 33,
+          "startMs": 11927000
+        },
+        {
+          "chapter": 34,
+          "startMs": 12305000
+        },
+        {
+          "chapter": 35,
+          "startMs": 12621000
+        },
+        {
+          "chapter": 36,
+          "startMs": 12915000
+        },
+        {
+          "chapter": 37,
+          "startMs": 13343000
+        },
+        {
+          "chapter": 38,
+          "startMs": 13620000
+        },
+        {
+          "chapter": 39,
+          "startMs": 14002000
+        },
+        {
+          "chapter": 40,
+          "startMs": 14248000
+        },
+        {
+          "chapter": 41,
+          "startMs": 14538000
+        },
+        {
+          "chapter": 42,
+          "startMs": 14808000
+        },
+        {
+          "chapter": 43,
+          "startMs": 15095000
+        },
+        {
+          "chapter": 44,
+          "startMs": 15283000
+        },
+        {
+          "chapter": 45,
+          "startMs": 15806000
+        },
+        {
+          "chapter": 46,
+          "startMs": 15867000
+        },
+        {
+          "chapter": 47,
+          "startMs": 16285000
+        },
+        {
+          "chapter": 48,
+          "startMs": 16396000
+        },
+        {
+          "chapter": 49,
+          "startMs": 16993000
+        },
+        {
+          "chapter": 50,
+          "startMs": 17605000
+        },
+        {
+          "chapter": 51,
+          "startMs": 18328000
+        },
+        {
+          "chapter": 52,
+          "startMs": 19280000
+        }
+      ]
+    },
+    "Lamentações": {
+      "chapters": [
+        {
+          "chapter": 1,
+          "startMs": 8000
+        },
+        {
+          "chapter": 2,
+          "startMs": 338000
+        },
+        {
+          "chapter": 3,
+          "startMs": 689000
+        },
+        {
+          "chapter": 4,
+          "startMs": 1144000
+        },
+        {
+          "chapter": 5,
+          "startMs": 1463000
+        }
+      ]
+    },
+    "Ezequiel": {
+      "chapters": [
+        {
+          "chapter": 1,
+          "startMs": 8000
+        },
+        {
+          "chapter": 2,
+          "startMs": 308000
+        },
+        {
+          "chapter": 3,
+          "startMs": 432000
+        },
+        {
+          "chapter": 4,
+          "startMs": 770000
+        },
+        {
+          "chapter": 5,
+          "startMs": 1001000
+        },
+        {
+          "chapter": 6,
+          "startMs": 1252000
+        },
+        {
+          "chapter": 7,
+          "startMs": 1457000
+        },
+        {
+          "chapter": 8,
+          "startMs": 1823000
+        },
+        {
+          "chapter": 9,
+          "startMs": 2081000
+        },
+        {
+          "chapter": 10,
+          "startMs": 2251000
+        },
+        {
+          "chapter": 11,
+          "startMs": 2491000
+        },
+        {
+          "chapter": 12,
+          "startMs": 2774000
+        },
+        {
+          "chapter": 13,
+          "startMs": 3121000
+        },
+        {
+          "chapter": 14,
+          "startMs": 3463000
+        },
+        {
+          "chapter": 15,
+          "startMs": 3795000
+        },
+        {
+          "chapter": 16,
+          "startMs": 3891000
+        },
+        {
+          "chapter": 17,
+          "startMs": 4701000
+        },
+        {
+          "chapter": 18,
+          "startMs": 5036000
+        },
+        {
+          "chapter": 19,
+          "startMs": 5463000
+        },
+        {
+          "chapter": 20,
+          "startMs": 5615000
+        },
+        {
+          "chapter": 21,
+          "startMs": 6331000
+        },
+        {
+          "chapter": 22,
+          "startMs": 6725000
+        },
+        {
+          "chapter": 23,
+          "startMs": 7107000
+        },
+        {
+          "chapter": 24,
+          "startMs": 7692000
+        },
+        {
+          "chapter": 25,
+          "startMs": 7989000
+        },
+        {
+          "chapter": 26,
+          "startMs": 8187000
+        },
+        {
+          "chapter": 27,
+          "startMs": 8480000
+        },
+        {
+          "chapter": 28,
+          "startMs": 8847000
+        },
+        {
+          "chapter": 29,
+          "startMs": 9219000
+        },
+        {
+          "chapter": 30,
+          "startMs": 9494000
+        },
+        {
+          "chapter": 31,
+          "startMs": 9794000
+        },
+        {
+          "chapter": 32,
+          "startMs": 10078000
+        },
+        {
+          "chapter": 33,
+          "startMs": 10520000
+        },
+        {
+          "chapter": 34,
+          "startMs": 10977000
+        },
+        {
+          "chapter": 35,
+          "startMs": 11380000
+        },
+        {
+          "chapter": 36,
+          "startMs": 11553000
+        },
+        {
+          "chapter": 37,
+          "startMs": 12099000
+        },
+        {
+          "chapter": 38,
+          "startMs": 12506000
+        },
+        {
+          "chapter": 39,
+          "startMs": 12833000
+        },
+        {
+          "chapter": 40,
+          "startMs": 13207000
+        },
+        {
+          "chapter": 41,
+          "startMs": 13775000
+        },
+        {
+          "chapter": 42,
+          "startMs": 14086000
+        },
+        {
+          "chapter": 43,
+          "startMs": 14305000
+        },
+        {
+          "chapter": 44,
+          "startMs": 14676000
+        },
+        {
+          "chapter": 45,
+          "startMs": 15146000
+        },
+        {
+          "chapter": 46,
+          "startMs": 15500000
+        },
+        {
+          "chapter": 47,
+          "startMs": 15826000
+        },
+        {
+          "chapter": 48,
+          "startMs": 16137000
+        }
+      ]
+    },
+    "Daniel": {
+      "chapters": [
+        {
+          "chapter": 1,
+          "startMs": 8000
+        },
+        {
+          "chapter": 2,
+          "startMs": 243000
+        },
+        {
+          "chapter": 3,
+          "startMs": 818000
+        },
+        {
+          "chapter": 4,
+          "startMs": 1186000
+        },
+        {
+          "chapter": 5,
+          "startMs": 1696000
+        },
+        {
+          "chapter": 6,
+          "startMs": 2061000
+        },
+        {
+          "chapter": 7,
+          "startMs": 2425000
+        },
+        {
+          "chapter": 8,
+          "startMs": 2797000
+        },
+        {
+          "chapter": 9,
+          "startMs": 3125000
+        },
+        {
+          "chapter": 10,
+          "startMs": 3557000
+        },
+        {
+          "chapter": 11,
+          "startMs": 3822000
+        },
+        {
+          "chapter": 12,
+          "startMs": 4447000
+        }
+      ]
+    },
+    "Oséias": {
+      "chapters": [
+        {
+          "chapter": 1,
+          "startMs": 8000
+        },
+        {
+          "chapter": 2,
+          "startMs": 177000
+        },
+        {
+          "chapter": 3,
+          "startMs": 497000
+        },
+        {
+          "chapter": 4,
+          "startMs": 581000
+        },
+        {
+          "chapter": 5,
+          "startMs": 851000
+        },
+        {
+          "chapter": 6,
+          "startMs": 1069000
+        },
+        {
+          "chapter": 7,
+          "startMs": 1203000
+        },
+        {
+          "chapter": 8,
+          "startMs": 1442000
+        },
+        {
+          "chapter": 9,
+          "startMs": 1624000
+        },
+        {
+          "chapter": 10,
+          "startMs": 1903000
+        },
+        {
+          "chapter": 11,
+          "startMs": 2138000
+        },
+        {
+          "chapter": 12,
+          "startMs": 2310000
+        },
+        {
+          "chapter": 13,
+          "startMs": 2499000
+        },
+        {
+          "chapter": 14,
+          "startMs": 2746000
+        }
+      ]
+    },
+    "Joel": {
+      "chapters": [
+        {
+          "chapter": 1,
+          "startMs": 8000
+        },
+        {
+          "chapter": 2,
+          "startMs": 252000
+        },
+        {
+          "chapter": 3,
+          "startMs": 738000
+        }
+      ]
+    },
+    "Amós": {
+      "chapters": [
+        {
+          "chapter": 1,
+          "startMs": 8000
+        },
+        {
+          "chapter": 2,
+          "startMs": 222000
+        },
+        {
+          "chapter": 3,
+          "startMs": 468000
+        },
+        {
+          "chapter": 4,
+          "startMs": 652000
+        },
+        {
+          "chapter": 5,
+          "startMs": 882000
+        },
+        {
+          "chapter": 6,
+          "startMs": 1269000
+        },
+        {
+          "chapter": 7,
+          "startMs": 1472000
+        },
+        {
+          "chapter": 8,
+          "startMs": 1684000
+        },
+        {
+          "chapter": 9,
+          "startMs": 1901000
+        }
+      ]
+    },
+    "Obadias": {
+      "chapters": [
+        {
+          "chapter": 1,
+          "startMs": 8000
+        }
+      ]
+    },
+    "Jonas": {
+      "chapters": [
+        {
+          "chapter": 1,
+          "startMs": 8000
+        },
+        {
+          "chapter": 2,
+          "startMs": 231000
+        },
+        {
+          "chapter": 3,
+          "startMs": 340000
+        },
+        {
+          "chapter": 4,
+          "startMs": 478000
+        }
+      ]
+    },
+    "Miquéias": {
+      "chapters": [
+        {
+          "chapter": 1,
+          "startMs": 9000
+        },
+        {
+          "chapter": 2,
+          "startMs": 243000
+        },
+        {
+          "chapter": 3,
+          "startMs": 442000
+        },
+        {
+          "chapter": 4,
+          "startMs": 612000
+        },
+        {
+          "chapter": 5,
+          "startMs": 859000
+        },
+        {
+          "chapter": 6,
+          "startMs": 1064000
+        },
+        {
+          "chapter": 7,
+          "startMs": 1293000
+        }
+      ]
+    },
+    "Naum": {
+      "chapters": [
+        {
+          "chapter": 1,
+          "startMs": 8000
+        },
+        {
+          "chapter": 2,
+          "startMs": 221000
+        },
+        {
+          "chapter": 3,
+          "startMs": 408000
+        }
+      ]
+    },
+    "Habacuque": {
+      "chapters": [
+        {
+          "chapter": 1,
+          "startMs": 8000
+        },
+        {
+          "chapter": 2,
+          "startMs": 218000
+        },
+        {
+          "chapter": 3,
+          "startMs": 523000
+        }
+      ]
+    },
+    "Sofonias": {
+      "chapters": [
+        {
+          "chapter": 1,
+          "startMs": 8000
+        },
+        {
+          "chapter": 2,
+          "startMs": 290000
+        },
+        {
+          "chapter": 3,
+          "startMs": 521000
+        }
+      ]
+    },
+    "Ageu": {
+      "chapters": [
+        {
+          "chapter": 1,
+          "startMs": 8000
+        },
+        {
+          "chapter": 2,
+          "startMs": 243000
+        }
+      ]
+    },
+    "Zacarias": {
+      "chapters": [
+        {
+          "chapter": 1,
+          "startMs": 9000
+        },
+        {
+          "chapter": 2,
+          "startMs": 303000
+        },
+        {
+          "chapter": 3,
+          "startMs": 455000
+        },
+        {
+          "chapter": 4,
+          "startMs": 605000
+        },
+        {
+          "chapter": 5,
+          "startMs": 758000
+        },
+        {
+          "chapter": 6,
+          "startMs": 890000
+        },
+        {
+          "chapter": 7,
+          "startMs": 1087000
+        },
+        {
+          "chapter": 8,
+          "startMs": 1273000
+        },
+        {
+          "chapter": 9,
+          "startMs": 1586000
+        },
+        {
+          "chapter": 10,
+          "startMs": 1820000
+        },
+        {
+          "chapter": 11,
+          "startMs": 2033000
+        },
+        {
+          "chapter": 12,
+          "startMs": 2284000
+        },
+        {
+          "chapter": 13,
+          "startMs": 2527000
+        },
+        {
+          "chapter": 14,
+          "startMs": 2700000
+        }
+      ]
+    },
+    "Malaquias": {
+      "chapters": [
+        {
+          "chapter": 1,
+          "startMs": 8000
+        },
+        {
+          "chapter": 2,
+          "startMs": 321000
+        },
+        {
+          "chapter": 3,
+          "startMs": 605000
+        },
+        {
+          "chapter": 4,
+          "startMs": 923000
+        }
+      ]
+    },
+    "Mateus": {
+      "chapters": [
+        {
+          "chapter": 1,
+          "startMs": 7000
+        },
+        {
+          "chapter": 2,
+          "startMs": 316000
+        },
+        {
+          "chapter": 3,
+          "startMs": 666000
+        },
+        {
+          "chapter": 4,
+          "startMs": 922000
+        },
+        {
+          "chapter": 5,
+          "startMs": 1262000
+        },
+        {
+          "chapter": 6,
+          "startMs": 1894000
+        },
+        {
+          "chapter": 7,
+          "startMs": 2316000
+        },
+        {
+          "chapter": 8,
+          "startMs": 2611000
+        },
+        {
+          "chapter": 9,
+          "startMs": 2981000
+        },
+        {
+          "chapter": 10,
+          "startMs": 3407000
+        },
+        {
+          "chapter": 11,
+          "startMs": 3841000
+        },
+        {
+          "chapter": 12,
+          "startMs": 4150000
+        },
+        {
+          "chapter": 13,
+          "startMs": 4654000
+        },
+        {
+          "chapter": 14,
+          "startMs": 5186000
+        },
+        {
+          "chapter": 15,
+          "startMs": 5526000
+        },
+        {
+          "chapter": 16,
+          "startMs": 5876000
+        },
+        {
+          "chapter": 17,
+          "startMs": 6188000
+        },
+        {
+          "chapter": 18,
+          "startMs": 6488000
+        },
+        {
+          "chapter": 19,
+          "startMs": 6792000
+        },
+        {
+          "chapter": 20,
+          "startMs": 7107000
+        },
+        {
+          "chapter": 21,
+          "startMs": 7418000
+        },
+        {
+          "chapter": 22,
+          "startMs": 7915000
+        },
+        {
+          "chapter": 23,
+          "startMs": 8293000
+        },
+        {
+          "chapter": 24,
+          "startMs": 8713000
+        },
+        {
+          "chapter": 25,
+          "startMs": 9119000
+        },
+        {
+          "chapter": 26,
+          "startMs": 9465000
+        },
+        {
+          "chapter": 27,
+          "startMs": 10201000
+        },
+        {
+          "chapter": 28,
+          "startMs": 10805000
+        }
+      ]
+    },
+    "Marcos": {
+      "chapters": [
+        {
+          "chapter": 1,
+          "startMs": 7000
+        },
+        {
+          "chapter": 2,
+          "startMs": 429000
+        },
+        {
+          "chapter": 3,
+          "startMs": 728000
+        },
+        {
+          "chapter": 4,
+          "startMs": 1060000
+        },
+        {
+          "chapter": 5,
+          "startMs": 1424000
+        },
+        {
+          "chapter": 6,
+          "startMs": 1826000
+        },
+        {
+          "chapter": 7,
+          "startMs": 2348000
+        },
+        {
+          "chapter": 8,
+          "startMs": 2666000
+        },
+        {
+          "chapter": 9,
+          "startMs": 3016000
+        },
+        {
+          "chapter": 10,
+          "startMs": 3452000
+        },
+        {
+          "chapter": 11,
+          "startMs": 3935000
+        },
+        {
+          "chapter": 12,
+          "startMs": 4245000
+        },
+        {
+          "chapter": 13,
+          "startMs": 4700000
+        },
+        {
+          "chapter": 14,
+          "startMs": 5022000
+        },
+        {
+          "chapter": 15,
+          "startMs": 5717000
+        },
+        {
+          "chapter": 16,
+          "startMs": 6131000
+        }
+      ]
+    },
+    "Lucas": {
+      "chapters": [
+        {
+          "chapter": 1,
+          "startMs": 8000
+        },
+        {
+          "chapter": 2,
+          "startMs": 720000
+        },
+        {
+          "chapter": 3,
+          "startMs": 1179000
+        },
+        {
+          "chapter": 4,
+          "startMs": 1592000
+        },
+        {
+          "chapter": 5,
+          "startMs": 2016000
+        },
+        {
+          "chapter": 6,
+          "startMs": 2420000
+        },
+        {
+          "chapter": 7,
+          "startMs": 2967000
+        },
+        {
+          "chapter": 8,
+          "startMs": 3439000
+        },
+        {
+          "chapter": 9,
+          "startMs": 4035000
+        },
+        {
+          "chapter": 10,
+          "startMs": 4654000
+        },
+        {
+          "chapter": 11,
+          "startMs": 5068000
+        },
+        {
+          "chapter": 12,
+          "startMs": 5593000
+        },
+        {
+          "chapter": 13,
+          "startMs": 6147000
+        },
+        {
+          "chapter": 14,
+          "startMs": 6518000
+        },
+        {
+          "chapter": 15,
+          "startMs": 6797000
+        },
+        {
+          "chapter": 16,
+          "startMs": 7083000
+        },
+        {
+          "chapter": 17,
+          "startMs": 7379000
+        },
+        {
+          "chapter": 18,
+          "startMs": 7687000
+        },
+        {
+          "chapter": 19,
+          "startMs": 8071000
+        },
+        {
+          "chapter": 20,
+          "startMs": 8480000
+        },
+        {
+          "chapter": 21,
+          "startMs": 8848000
+        },
+        {
+          "chapter": 22,
+          "startMs": 9163000
+        },
+        {
+          "chapter": 23,
+          "startMs": 9776000
+        },
+        {
+          "chapter": 24,
+          "startMs": 10279000
+        }
+      ]
+    },
+    "João": {
+      "chapters": [
+        {
+          "chapter": 1,
+          "startMs": 8000
+        },
+        {
+          "chapter": 2,
+          "startMs": 478000
+        },
+        {
+          "chapter": 3,
+          "startMs": 700000
+        },
+        {
+          "chapter": 4,
+          "startMs": 1112000
+        },
+        {
+          "chapter": 5,
+          "startMs": 1601000
+        },
+        {
+          "chapter": 6,
+          "startMs": 1996000
+        },
+        {
+          "chapter": 7,
+          "startMs": 2617000
+        },
+        {
+          "chapter": 8,
+          "startMs": 3072000
+        },
+        {
+          "chapter": 9,
+          "startMs": 3681000
+        },
+        {
+          "chapter": 10,
+          "startMs": 4085000
+        },
+        {
+          "chapter": 11,
+          "startMs": 4443000
+        },
+        {
+          "chapter": 12,
+          "startMs": 4930000
+        },
+        {
+          "chapter": 13,
+          "startMs": 5420000
+        },
+        {
+          "chapter": 14,
+          "startMs": 5764000
+        },
+        {
+          "chapter": 15,
+          "startMs": 6085000
+        },
+        {
+          "chapter": 16,
+          "startMs": 6326000
+        },
+        {
+          "chapter": 17,
+          "startMs": 6630000
+        },
+        {
+          "chapter": 18,
+          "startMs": 6903000
+        },
+        {
+          "chapter": 19,
+          "startMs": 7316000
+        },
+        {
+          "chapter": 20,
+          "startMs": 7785000
+        },
+        {
+          "chapter": 21,
+          "startMs": 8103000
+        }
+      ]
+    },
+    "Atos": {
+      "chapters": [
+        {
+          "chapter": 1,
+          "startMs": 8000
+        },
+        {
+          "chapter": 2,
+          "startMs": 283000
+        },
+        {
+          "chapter": 3,
+          "startMs": 734000
+        },
+        {
+          "chapter": 4,
+          "startMs": 1014000
+        },
+        {
+          "chapter": 5,
+          "startMs": 1401000
+        },
+        {
+          "chapter": 6,
+          "startMs": 1833000
+        },
+        {
+          "chapter": 7,
+          "startMs": 2015000
+        },
+        {
+          "chapter": 8,
+          "startMs": 2598000
+        },
+        {
+          "chapter": 9,
+          "startMs": 2970000
+        },
+        {
+          "chapter": 10,
+          "startMs": 3430000
+        },
+        {
+          "chapter": 11,
+          "startMs": 3918000
+        },
+        {
+          "chapter": 12,
+          "startMs": 4233000
+        },
+        {
+          "chapter": 13,
+          "startMs": 4567000
+        },
+        {
+          "chapter": 14,
+          "startMs": 5152000
+        },
+        {
+          "chapter": 15,
+          "startMs": 5480000
+        },
+        {
+          "chapter": 16,
+          "startMs": 5959000
+        },
+        {
+          "chapter": 17,
+          "startMs": 6440000
+        },
+        {
+          "chapter": 18,
+          "startMs": 6878000
+        },
+        {
+          "chapter": 19,
+          "startMs": 7211000
+        },
+        {
+          "chapter": 20,
+          "startMs": 7684000
+        },
+        {
+          "chapter": 21,
+          "startMs": 8087000
+        },
+        {
+          "chapter": 22,
+          "startMs": 8588000
+        },
+        {
+          "chapter": 23,
+          "startMs": 8937000
+        },
+        {
+          "chapter": 24,
+          "startMs": 9344000
+        },
+        {
+          "chapter": 25,
+          "startMs": 9644000
+        },
+        {
+          "chapter": 26,
+          "startMs": 9982000
+        },
+        {
+          "chapter": 27,
+          "startMs": 10358000
+        },
+        {
+          "chapter": 28,
+          "startMs": 10744000
+        }
+      ]
+    },
+    "Romanos": {
+      "chapters": [
+        {
+          "chapter": 1,
+          "startMs": 9000
+        },
+        {
+          "chapter": 2,
+          "startMs": 410000
+        },
+        {
+          "chapter": 3,
+          "startMs": 717000
+        },
+        {
+          "chapter": 4,
+          "startMs": 1109000
+        },
+        {
+          "chapter": 5,
+          "startMs": 1496000
+        },
+        {
+          "chapter": 6,
+          "startMs": 1818000
+        },
+        {
+          "chapter": 7,
+          "startMs": 2118000
+        },
+        {
+          "chapter": 8,
+          "startMs": 2455000
+        },
+        {
+          "chapter": 9,
+          "startMs": 2961000
+        },
+        {
+          "chapter": 10,
+          "startMs": 3306000
+        },
+        {
+          "chapter": 11,
+          "startMs": 3633000
+        },
+        {
+          "chapter": 12,
+          "startMs": 4153000
+        },
+        {
+          "chapter": 13,
+          "startMs": 4430000
+        },
+        {
+          "chapter": 14,
+          "startMs": 4601000
+        },
+        {
+          "chapter": 15,
+          "startMs": 4952000
+        },
+        {
+          "chapter": 16,
+          "startMs": 5356000
+        }
+      ]
+    },
+    "1 Coríntios": {
+      "chapters": [
+        {
+          "chapter": 1,
+          "startMs": 8000
+        },
+        {
+          "chapter": 2,
+          "startMs": 357000
+        },
+        {
+          "chapter": 3,
+          "startMs": 589000
+        },
+        {
+          "chapter": 4,
+          "startMs": 818000
+        },
+        {
+          "chapter": 5,
+          "startMs": 1105000
+        },
+        {
+          "chapter": 6,
+          "startMs": 1311000
+        },
+        {
+          "chapter": 7,
+          "startMs": 1576000
+        },
+        {
+          "chapter": 8,
+          "startMs": 2092000
+        },
+        {
+          "chapter": 9,
+          "startMs": 2303000
+        },
+        {
+          "chapter": 10,
+          "startMs": 2610000
+        },
+        {
+          "chapter": 11,
+          "startMs": 3024000
+        },
+        {
+          "chapter": 12,
+          "startMs": 3383000
+        },
+        {
+          "chapter": 13,
+          "startMs": 3811000
+        },
+        {
+          "chapter": 14,
+          "startMs": 3997000
+        },
+        {
+          "chapter": 15,
+          "startMs": 4469000
+        },
+        {
+          "chapter": 16,
+          "startMs": 5105000
+        }
+      ]
+    },
+    "2 Coríntios": {
+      "chapters": [
+        {
+          "chapter": 1,
+          "startMs": 8000
+        },
+        {
+          "chapter": 2,
+          "startMs": 363000
+        },
+        {
+          "chapter": 3,
+          "startMs": 582000
+        },
+        {
+          "chapter": 4,
+          "startMs": 807000
+        },
+        {
+          "chapter": 5,
+          "startMs": 1063000
+        },
+        {
+          "chapter": 6,
+          "startMs": 1364000
+        },
+        {
+          "chapter": 7,
+          "startMs": 1590000
+        },
+        {
+          "chapter": 8,
+          "startMs": 1814000
+        },
+        {
+          "chapter": 9,
+          "startMs": 2083000
+        },
+        {
+          "chapter": 10,
+          "startMs": 2293000
+        },
+        {
+          "chapter": 11,
+          "startMs": 2524000
+        },
+        {
+          "chapter": 12,
+          "startMs": 2895000
+        },
+        {
+          "chapter": 13,
+          "startMs": 3246000
+        }
+      ]
+    },
+    "Gálatas": {
+      "chapters": [
+        {
+          "chapter": 1,
+          "startMs": 8000
+        },
+        {
+          "chapter": 2,
+          "startMs": 230000
+        },
+        {
+          "chapter": 3,
+          "startMs": 543000
+        },
+        {
+          "chapter": 4,
+          "startMs": 986000
+        },
+        {
+          "chapter": 5,
+          "startMs": 1290000
+        },
+        {
+          "chapter": 6,
+          "startMs": 1648000
+        }
+      ]
+    },
+    "Efésios": {
+      "chapters": [
+        {
+          "chapter": 1,
+          "startMs": 8000
+        },
+        {
+          "chapter": 2,
+          "startMs": 253000
+        },
+        {
+          "chapter": 3,
+          "startMs": 522000
+        },
+        {
+          "chapter": 4,
+          "startMs": 753000
+        },
+        {
+          "chapter": 5,
+          "startMs": 1118000
+        },
+        {
+          "chapter": 6,
+          "startMs": 1424000
+        }
+      ]
+    },
+    "Filipenses": {
+      "chapters": [
+        {
+          "chapter": 1,
+          "startMs": 8000
+        },
+        {
+          "chapter": 2,
+          "startMs": 411000
+        },
+        {
+          "chapter": 3,
+          "startMs": 743000
+        },
+        {
+          "chapter": 4,
+          "startMs": 1029000
+        }
+      ]
+    },
+    "Colossenses": {
+      "chapters": [
+        {
+          "chapter": 1,
+          "startMs": 7000
+        },
+        {
+          "chapter": 2,
+          "startMs": 393000
+        },
+        {
+          "chapter": 3,
+          "startMs": 704000
+        },
+        {
+          "chapter": 4,
+          "startMs": 984000
+        }
+      ]
+    },
+    "1 Tessalonicenses": {
+      "chapters": [
+        {
+          "chapter": 1,
+          "startMs": 8000
+        },
+        {
+          "chapter": 2,
+          "startMs": 142000
+        },
+        {
+          "chapter": 3,
+          "startMs": 385000
+        },
+        {
+          "chapter": 4,
+          "startMs": 511000
+        },
+        {
+          "chapter": 5,
+          "startMs": 706000
+        }
+      ]
+    },
+    "2 Tessalonicenses": {
+      "chapters": [
+        {
+          "chapter": 1,
+          "startMs": 8000
+        },
+        {
+          "chapter": 2,
+          "startMs": 154000
+        },
+        {
+          "chapter": 3,
+          "startMs": 349000
+        }
+      ]
+    },
+    "1 Timóteo": {
+      "chapters": [
+        {
+          "chapter": 1,
+          "startMs": 8000
+        },
+        {
+          "chapter": 2,
+          "startMs": 230000
+        },
+        {
+          "chapter": 3,
+          "startMs": 363000
+        },
+        {
+          "chapter": 4,
+          "startMs": 508000
+        },
+        {
+          "chapter": 5,
+          "startMs": 666000
+        },
+        {
+          "chapter": 6,
+          "startMs": 902000
+        }
+      ]
+    },
+    "2 Timóteo": {
+      "chapters": [
+        {
+          "chapter": 1,
+          "startMs": 8000
+        },
+        {
+          "chapter": 2,
+          "startMs": 206000
+        },
+        {
+          "chapter": 3,
+          "startMs": 447000
+        },
+        {
+          "chapter": 4,
+          "startMs": 623000
+        }
+      ]
+    },
+    "Tito": {
+      "chapters": [
+        {
+          "chapter": 1,
+          "startMs": 7000
+        },
+        {
+          "chapter": 2,
+          "startMs": 182000
+        },
+        {
+          "chapter": 3,
+          "startMs": 333000
+        }
+      ]
+    },
+    "Filemom": {
+      "chapters": [
+        {
+          "chapter": 1,
+          "startMs": 8000
+        }
+      ]
+    },
+    "Hebreus": {
+      "chapters": [
+        {
+          "chapter": 1,
+          "startMs": 8000
+        },
+        {
+          "chapter": 2,
+          "startMs": 163000
+        },
+        {
+          "chapter": 3,
+          "startMs": 374000
+        },
+        {
+          "chapter": 4,
+          "startMs": 540000
+        },
+        {
+          "chapter": 5,
+          "startMs": 709000
+        },
+        {
+          "chapter": 6,
+          "startMs": 837000
+        },
+        {
+          "chapter": 7,
+          "startMs": 1050000
+        },
+        {
+          "chapter": 8,
+          "startMs": 1341000
+        },
+        {
+          "chapter": 9,
+          "startMs": 1488000
+        },
+        {
+          "chapter": 10,
+          "startMs": 1819000
+        },
+        {
+          "chapter": 11,
+          "startMs": 2169000
+        },
+        {
+          "chapter": 12,
+          "startMs": 2646000
+        },
+        {
+          "chapter": 13,
+          "startMs": 3033000
+        }
+      ]
+    },
+    "Tiago": {
+      "chapters": [
+        {
+          "chapter": 1,
+          "startMs": 8000
+        },
+        {
+          "chapter": 2,
+          "startMs": 265000
+        },
+        {
+          "chapter": 3,
+          "startMs": 508000
+        },
+        {
+          "chapter": 4,
+          "startMs": 708000
+        },
+        {
+          "chapter": 5,
+          "startMs": 872000
+        }
+      ]
+    },
+    "1 Pedro": {
+      "chapters": [
+        {
+          "chapter": 1,
+          "startMs": 8000
+        },
+        {
+          "chapter": 2,
+          "startMs": 314000
+        },
+        {
+          "chapter": 3,
+          "startMs": 598000
+        },
+        {
+          "chapter": 4,
+          "startMs": 850000
+        },
+        {
+          "chapter": 5,
+          "startMs": 1062000
+        }
+      ]
+    },
+    "2 Pedro": {
+      "chapters": [
+        {
+          "chapter": 1,
+          "startMs": 8000
+        },
+        {
+          "chapter": 2,
+          "startMs": 262000
+        },
+        {
+          "chapter": 3,
+          "startMs": 554000
+        }
+      ]
+    },
+    "1 João": {
+      "chapters": [
+        {
+          "chapter": 1,
+          "startMs": 8000
+        },
+        {
+          "chapter": 2,
+          "startMs": 144000
+        },
+        {
+          "chapter": 3,
+          "startMs": 490000
+        },
+        {
+          "chapter": 4,
+          "startMs": 791000
+        },
+        {
+          "chapter": 5,
+          "startMs": 1090000
+        }
+      ]
+    },
+    "2 João": {
+      "chapters": [
+        {
+          "chapter": 1,
+          "startMs": 8000
+        }
+      ]
+    },
+    "3 João": {
+      "chapters": [
+        {
+          "chapter": 1,
+          "startMs": 8000
+        }
+      ]
+    },
+    "Judas": {
+      "chapters": [
+        {
+          "chapter": 1,
+          "startMs": 8000
+        }
+      ]
+    },
+    "Apocalipse": {
+      "chapters": [
+        {
+          "chapter": 1,
+          "startMs": 9000
+        },
+        {
+          "chapter": 2,
+          "startMs": 256000
+        },
+        {
+          "chapter": 3,
+          "startMs": 636000
+        },
+        {
+          "chapter": 4,
+          "startMs": 983000
+        },
+        {
+          "chapter": 5,
+          "startMs": 1137000
+        },
+        {
+          "chapter": 6,
+          "startMs": 1336000
+        },
+        {
+          "chapter": 7,
+          "startMs": 1559000
+        },
+        {
+          "chapter": 8,
+          "startMs": 1771000
+        },
+        {
+          "chapter": 9,
+          "startMs": 1937000
+        },
+        {
+          "chapter": 10,
+          "startMs": 2162000
+        },
+        {
+          "chapter": 11,
+          "startMs": 2298000
+        },
+        {
+          "chapter": 12,
+          "startMs": 2551000
+        },
+        {
+          "chapter": 13,
+          "startMs": 2766000
+        },
+        {
+          "chapter": 14,
+          "startMs": 2994000
+        },
+        {
+          "chapter": 15,
+          "startMs": 3284000
+        },
+        {
+          "chapter": 16,
+          "startMs": 3410000
+        },
+        {
+          "chapter": 17,
+          "startMs": 3663000
+        },
+        {
+          "chapter": 18,
+          "startMs": 3898000
+        },
+        {
+          "chapter": 19,
+          "startMs": 4206000
+        },
+        {
+          "chapter": 20,
+          "startMs": 4490000
+        },
+        {
+          "chapter": 21,
+          "startMs": 4697000
+        },
+        {
+          "chapter": 22,
+          "startMs": 5044000
+        }
+      ]
+    }
+  }
+}
